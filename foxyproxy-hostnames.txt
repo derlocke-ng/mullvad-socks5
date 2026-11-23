@@ -92,9 +92,6 @@ socks5://dk-cph-wg-socks5-402.relays.mullvad.net:1080?title=dk-cph-wg-socks5-402
 socks5://ee-tll-wg-socks5-101.relays.mullvad.net:1080?title=ee-tll-wg-socks5-101&cc=EE&city=Tallinn&color=7dd22d&proxyDNS=true
 socks5://ee-tll-wg-socks5-102.relays.mullvad.net:1080?title=ee-tll-wg-socks5-102&cc=EE&city=Tallinn&color=7dd22d&proxyDNS=true
 socks5://ee-tll-wg-socks5-103.relays.mullvad.net:1080?title=ee-tll-wg-socks5-103&cc=EE&city=Tallinn&color=7dd22d&proxyDNS=true
-socks5://fi-hel-wg-socks5-001.relays.mullvad.net:1080?title=fi-hel-wg-socks5-001&cc=FI&city=Helsinki&color=592dd2&proxyDNS=true
-socks5://fi-hel-wg-socks5-002.relays.mullvad.net:1080?title=fi-hel-wg-socks5-002&cc=FI&city=Helsinki&color=592dd2&proxyDNS=true
-socks5://fi-hel-wg-socks5-003.relays.mullvad.net:1080?title=fi-hel-wg-socks5-003&cc=FI&city=Helsinki&color=592dd2&proxyDNS=true
 socks5://fi-hel-wg-socks5-101.relays.mullvad.net:1080?title=fi-hel-wg-socks5-101&cc=FI&city=Helsinki&color=592dd2&proxyDNS=true
 socks5://fi-hel-wg-socks5-102.relays.mullvad.net:1080?title=fi-hel-wg-socks5-102&cc=FI&city=Helsinki&color=592dd2&proxyDNS=true
 socks5://fi-hel-wg-socks5-103.relays.mullvad.net:1080?title=fi-hel-wg-socks5-103&cc=FI&city=Helsinki&color=592dd2&proxyDNS=true
