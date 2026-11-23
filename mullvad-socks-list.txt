@@ -1,4 +1,4 @@
-Mullvad SOCKS5 proxies: 527 (active relays, resolved names)
+Mullvad SOCKS5 proxies: 530 (active relays, resolved names)
 Reachable only through a Mullvad VPN connection.
 
 flag  country         city                socks5        port  hostname                                 relay          ipv4_in          ipv6_in                    speed  owned  provider
@@ -96,6 +96,9 @@ flag  country         city                socks5        port  hostname          
 🇪🇪    Estonia         Tallinn             10.124.1.249  1080  ee-tll-wg-socks5-101.relays.mullvad.net  ee-tll-wg-101  213.232.112.3    2a07:d883:704:1::f001      100    yes    xtom
 🇪🇪    Estonia         Tallinn             10.124.2.6    1080  ee-tll-wg-socks5-102.relays.mullvad.net  ee-tll-wg-102  213.232.112.166  2a07:d883:704:2::f001      100    yes    xtom
 🇪🇪    Estonia         Tallinn             10.124.2.7    1080  ee-tll-wg-socks5-103.relays.mullvad.net  ee-tll-wg-103  213.232.112.209  2a07:d883:704:3::f001      100    yes    xtom
+🇫🇮    Finland         Helsinki            10.124.0.21   1080  fi-hel-wg-socks5-001.relays.mullvad.net  fi-hel-wg-001  185.204.1.203    2a0c:f040:0:2790::a01f     10     yes    Creanova
+🇫🇮    Finland         Helsinki            10.124.0.111  1080  fi-hel-wg-socks5-002.relays.mullvad.net  fi-hel-wg-002  185.204.1.211    2a0c:f040:0:2790::a02f     10     yes    Creanova
+🇫🇮    Finland         Helsinki            10.124.0.112  1080  fi-hel-wg-socks5-003.relays.mullvad.net  fi-hel-wg-003  185.204.1.219    2a0c:f040:0:2790::a03f     10     yes    Creanova
 🇫🇮    Finland         Helsinki            10.124.2.53   1080  fi-hel-wg-socks5-101.relays.mullvad.net  fi-hel-wg-101  193.138.7.137    2a02:ed04:3581:1::f001     10     yes    Blix
 🇫🇮    Finland         Helsinki            10.124.2.54   1080  fi-hel-wg-socks5-102.relays.mullvad.net  fi-hel-wg-102  193.138.7.157    2a02:ed04:3581:2::f001     10     yes    Blix
 🇫🇮    Finland         Helsinki            10.124.2.55   1080  fi-hel-wg-socks5-103.relays.mullvad.net  fi-hel-wg-103  193.138.7.177    2a02:ed04:3581:3::f001     10     yes    Blix
