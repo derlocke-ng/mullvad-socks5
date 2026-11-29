@@ -22,10 +22,6 @@ socks5://10.124.0.214:1080?title=au-syd-wg-socks5-101&cc=AU&city=Sydney&color=2d
 socks5://10.124.0.215:1080?title=au-syd-wg-socks5-102&cc=AU&city=Sydney&color=2d48d2&proxyDNS=true
 socks5://10.124.0.141:1080?title=au-syd-wg-socks5-103&cc=AU&city=Sydney&color=2d48d2&proxyDNS=true
 socks5://10.124.0.211:1080?title=au-syd-wg-socks5-104&cc=AU&city=Sydney&color=2d48d2&proxyDNS=true
-socks5://10.124.2.70:1080?title=au-syd-wg-socks5-301&cc=AU&city=Sydney&color=2d48d2&proxyDNS=true
-socks5://10.124.2.71:1080?title=au-syd-wg-socks5-302&cc=AU&city=Sydney&color=2d48d2&proxyDNS=true
-socks5://10.124.2.72:1080?title=au-syd-wg-socks5-303&cc=AU&city=Sydney&color=2d48d2&proxyDNS=true
-socks5://10.124.2.73:1080?title=au-syd-wg-socks5-304&cc=AU&city=Sydney&color=2d48d2&proxyDNS=true
 socks5://10.124.0.182:1080?title=at-vie-wg-socks5-001&cc=AT&city=Vienna&color=78d22d&proxyDNS=true
 socks5://10.124.1.9:1080?title=at-vie-wg-socks5-002&cc=AT&city=Vienna&color=78d22d&proxyDNS=true
 socks5://10.124.1.10:1080?title=at-vie-wg-socks5-003&cc=AT&city=Vienna&color=78d22d&proxyDNS=true
@@ -38,8 +34,6 @@ socks5://10.124.0.10:1080?title=br-for-wg-socks5-001&cc=BR&city=Fortaleza&color=
 socks5://10.124.0.12:1080?title=br-for-wg-socks5-002&cc=BR&city=Fortaleza&color=2dd287&proxyDNS=true
 socks5://10.124.2.31:1080?title=br-sao-wg-socks5-201&cc=BR&city=Sao%20Paulo&color=2dd287&proxyDNS=true
 socks5://10.124.2.32:1080?title=br-sao-wg-socks5-202&cc=BR&city=Sao%20Paulo&color=2dd287&proxyDNS=true
-socks5://10.124.1.212:1080?title=br-sao-wg-socks5-301&cc=BR&city=Sao%20Paulo&color=2dd287&proxyDNS=true
-socks5://10.124.2.2:1080?title=br-sao-wg-socks5-302&cc=BR&city=Sao%20Paulo&color=2dd287&proxyDNS=true
 socks5://10.124.0.225:1080?title=bg-sof-wg-socks5-001&cc=BG&city=Sofia&color=9ad22d&proxyDNS=true
 socks5://10.124.0.226:1080?title=bg-sof-wg-socks5-002&cc=BG&city=Sofia&color=9ad22d&proxyDNS=true
 socks5://10.124.0.100:1080?title=bg-sof-wg-socks5-003&cc=BG&city=Sofia&color=9ad22d&proxyDNS=true
@@ -78,8 +72,6 @@ socks5://10.124.0.216:1080?title=co-bog-wg-socks5-001&cc=CO&city=Bogota&color=a7
 socks5://10.124.0.217:1080?title=co-bog-wg-socks5-002&cc=CO&city=Bogota&color=a7d22d&proxyDNS=true
 socks5://10.124.0.35:1080?title=hr-zag-wg-socks5-001&cc=HR&city=Zagreb&color=d2382d&proxyDNS=true
 socks5://10.124.0.74:1080?title=hr-zag-wg-socks5-002&cc=HR&city=Zagreb&color=d2382d&proxyDNS=true
-socks5://10.124.1.83:1080?title=cy-nic-wg-socks5-001&cc=CY&city=Nicosia&color=d24a2d&proxyDNS=true
-socks5://10.124.1.84:1080?title=cy-nic-wg-socks5-002&cc=CY&city=Nicosia&color=d24a2d&proxyDNS=true
 socks5://10.124.0.77:1080?title=cz-prg-wg-socks5-101&cc=CZ&city=Prague&color=2dd27a&proxyDNS=true
 socks5://10.124.0.48:1080?title=cz-prg-wg-socks5-103&cc=CZ&city=Prague&color=2dd27a&proxyDNS=true
 socks5://10.124.2.57:1080?title=cz-prg-wg-socks5-201&cc=CZ&city=Prague&color=2dd27a&proxyDNS=true
@@ -102,8 +94,6 @@ socks5://10.124.2.56:1080?title=fi-hel-wg-socks5-104&cc=FI&city=Helsinki&color=5
 socks5://10.124.0.155:1080?title=fi-hel-wg-socks5-201&cc=FI&city=Helsinki&color=592dd2&proxyDNS=true
 socks5://10.124.0.194:1080?title=fi-hel-wg-socks5-202&cc=FI&city=Helsinki&color=592dd2&proxyDNS=true
 socks5://10.124.0.210:1080?title=fi-hel-wg-socks5-203&cc=FI&city=Helsinki&color=592dd2&proxyDNS=true
-socks5://10.124.1.63:1080?title=fr-bod-wg-socks5-001&cc=FR&city=Bordeaux&color=d2c12d&proxyDNS=true
-socks5://10.124.1.64:1080?title=fr-bod-wg-socks5-002&cc=FR&city=Bordeaux&color=d2c12d&proxyDNS=true
 socks5://10.124.0.45:1080?title=fr-mrs-wg-socks5-001&cc=FR&city=Marseille&color=d2c12d&proxyDNS=true
 socks5://10.124.1.183:1080?title=fr-mrs-wg-socks5-002&cc=FR&city=Marseille&color=d2c12d&proxyDNS=true
 socks5://10.124.0.116:1080?title=fr-par-wg-socks5-001&cc=FR&city=Paris&color=d2c12d&proxyDNS=true
@@ -190,7 +180,6 @@ socks5://10.124.2.1:1080?title=nl-ams-wg-socks5-203&cc=NL&city=Amsterdam&color=4
 socks5://10.124.0.244:1080?title=nl-ams-wg-socks5-301&cc=NL&city=Amsterdam&color=47d22d&proxyDNS=true
 socks5://10.124.0.245:1080?title=nl-ams-wg-socks5-302&cc=NL&city=Amsterdam&color=47d22d&proxyDNS=true
 socks5://10.124.1.121:1080?title=nl-ams-wg-socks5-303&cc=NL&city=Amsterdam&color=47d22d&proxyDNS=true
-socks5://10.124.1.48:1080?title=nl-ams-wg-socks5-402&cc=NL&city=Amsterdam&color=47d22d&proxyDNS=true
 socks5://10.124.0.218:1080?title=nz-akl-wg-socks5-301&cc=NZ&city=Auckland&color=2d39d2&proxyDNS=true
 socks5://10.124.0.219:1080?title=nz-akl-wg-socks5-302&cc=NZ&city=Auckland&color=2d39d2&proxyDNS=true
 socks5://10.124.0.5:1080?title=nz-akl-wg-socks5-303&cc=NZ&city=Auckland&color=2d39d2&proxyDNS=true
@@ -217,7 +206,6 @@ socks5://10.124.2.45:1080?title=pl-waw-wg-socks5-201&cc=PL&city=Warsaw&color=d0d
 socks5://10.124.2.46:1080?title=pl-waw-wg-socks5-202&cc=PL&city=Warsaw&color=d0d22d&proxyDNS=true
 socks5://10.124.0.198:1080?title=pt-lis-wg-socks5-201&cc=PT&city=Lisbon&color=99d22d&proxyDNS=true
 socks5://10.124.0.199:1080?title=pt-lis-wg-socks5-202&cc=PT&city=Lisbon&color=99d22d&proxyDNS=true
-socks5://10.124.1.75:1080?title=pt-lis-wg-socks5-301&cc=PT&city=Lisbon&color=99d22d&proxyDNS=true
 socks5://10.124.1.25:1080?title=ro-buh-wg-socks5-011&cc=RO&city=Bucharest&color=c8d22d&proxyDNS=true
 socks5://10.124.1.27:1080?title=ro-buh-wg-socks5-012&cc=RO&city=Bucharest&color=c8d22d&proxyDNS=true
 socks5://10.124.2.9:1080?title=ro-buh-wg-socks5-013&cc=RO&city=Bucharest&color=c8d22d&proxyDNS=true
@@ -231,12 +219,8 @@ socks5://10.124.1.52:1080?title=sg-sin-wg-socks5-102&cc=SG&city=Singapore&color=
 socks5://10.124.1.54:1080?title=sg-sin-wg-socks5-103&cc=SG&city=Singapore&color=d2612d&proxyDNS=true
 socks5://10.124.2.3:1080?title=sk-bts-wg-socks5-001&cc=SK&city=Bratislava&color=2d83d2&proxyDNS=true
 socks5://10.124.2.4:1080?title=sk-bts-wg-socks5-002&cc=SK&city=Bratislava&color=2d83d2&proxyDNS=true
-socks5://10.124.0.248:1080?title=si-lju-wg-socks5-001&cc=SI&city=Ljubljana&color=c12dd2&proxyDNS=true
-socks5://10.124.0.249:1080?title=si-lju-wg-socks5-002&cc=SI&city=Ljubljana&color=c12dd2&proxyDNS=true
 socks5://10.124.2.59:1080?title=za-jnb-wg-socks5-001&cc=ZA&city=Johannesburg&color=63d22d&proxyDNS=true
 socks5://10.124.2.60:1080?title=za-jnb-wg-socks5-002&cc=ZA&city=Johannesburg&color=63d22d&proxyDNS=true
-socks5://10.124.0.252:1080?title=es-bcn-wg-socks5-001&cc=ES&city=Barcelona&color=2d6fd2&proxyDNS=true
-socks5://10.124.0.253:1080?title=es-bcn-wg-socks5-002&cc=ES&city=Barcelona&color=2d6fd2&proxyDNS=true
 socks5://10.124.0.33:1080?title=es-bcn-wg-socks5-101&cc=ES&city=Barcelona&color=2d6fd2&proxyDNS=true
 socks5://10.124.0.73:1080?title=es-bcn-wg-socks5-102&cc=ES&city=Barcelona&color=2d6fd2&proxyDNS=true
 socks5://10.124.0.123:1080?title=es-bcn-wg-socks5-103&cc=ES&city=Barcelona&color=2d6fd2&proxyDNS=true
@@ -245,8 +229,6 @@ socks5://10.124.1.222:1080?title=es-mad-wg-socks5-102&cc=ES&city=Madrid&color=2d
 socks5://10.124.2.8:1080?title=es-mad-wg-socks5-203&cc=ES&city=Madrid&color=2d6fd2&proxyDNS=true
 socks5://10.124.1.12:1080?title=es-mad-wg-socks5-204&cc=ES&city=Madrid&color=2d6fd2&proxyDNS=true
 socks5://10.124.1.13:1080?title=es-mad-wg-socks5-205&cc=ES&city=Madrid&color=2d6fd2&proxyDNS=true
-socks5://10.124.1.2:1080?title=es-vlc-wg-socks5-001&cc=ES&city=Valencia&color=2d6fd2&proxyDNS=true
-socks5://10.124.1.3:1080?title=es-vlc-wg-socks5-002&cc=ES&city=Valencia&color=2d6fd2&proxyDNS=true
 socks5://10.124.0.20:1080?title=se-got-wg-socks5-001&cc=SE&city=Gothenburg&color=59d22d&proxyDNS=true
 socks5://10.124.0.49:1080?title=se-got-wg-socks5-002&cc=SE&city=Gothenburg&color=59d22d&proxyDNS=true
 socks5://10.124.0.152:1080?title=se-got-wg-socks5-003&cc=SE&city=Gothenburg&color=59d22d&proxyDNS=true
@@ -298,8 +280,6 @@ socks5://10.124.1.4:1080?title=th-bkk-wg-socks5-001&cc=TH&city=Bangkok&color=2dd
 socks5://10.124.1.5:1080?title=th-bkk-wg-socks5-002&cc=TH&city=Bangkok&color=2dd24c&proxyDNS=true
 socks5://10.124.1.71:1080?title=tr-ist-wg-socks5-001&cc=TR&city=Istanbul&color=c0d22d&proxyDNS=true
 socks5://10.124.1.72:1080?title=tr-ist-wg-socks5-002&cc=TR&city=Istanbul&color=c0d22d&proxyDNS=true
-socks5://10.124.0.246:1080?title=gb-glw-wg-socks5-001&cc=GB&city=Glasgow&color=d22d4c&proxyDNS=true
-socks5://10.124.0.247:1080?title=gb-glw-wg-socks5-002&cc=GB&city=Glasgow&color=d22d4c&proxyDNS=true
 socks5://10.124.0.59:1080?title=gb-lon-wg-socks5-001&cc=GB&city=London&color=d22d4c&proxyDNS=true
 socks5://10.124.0.60:1080?title=gb-lon-wg-socks5-002&cc=GB&city=London&color=d22d4c&proxyDNS=true
 socks5://10.124.1.16:1080?title=gb-lon-wg-socks5-003&cc=GB&city=London&color=d22d4c&proxyDNS=true
@@ -322,9 +302,6 @@ socks5://10.124.0.195:1080?title=ua-iev-wg-socks5-002&cc=UA&city=Kyiv&color=2d58
 socks5://10.124.2.22:1080?title=us-qas-wg-socks5-101&cc=US&city=Ashburn%2C%20VA&color=2dd2d0&proxyDNS=true
 socks5://10.124.2.23:1080?title=us-qas-wg-socks5-102&cc=US&city=Ashburn%2C%20VA&color=2dd2d0&proxyDNS=true
 socks5://10.124.2.24:1080?title=us-qas-wg-socks5-103&cc=US&city=Ashburn%2C%20VA&color=2dd2d0&proxyDNS=true
-socks5://10.124.1.167:1080?title=us-qas-wg-socks5-201&cc=US&city=Ashburn%2C%20VA&color=2dd2d0&proxyDNS=true
-socks5://10.124.1.169:1080?title=us-qas-wg-socks5-203&cc=US&city=Ashburn%2C%20VA&color=2dd2d0&proxyDNS=true
-socks5://10.124.1.170:1080?title=us-qas-wg-socks5-204&cc=US&city=Ashburn%2C%20VA&color=2dd2d0&proxyDNS=true
 socks5://10.124.2.80:1080?title=us-qas-wg-socks5-301&cc=US&city=Ashburn%2C%20VA&color=2dd2d0&proxyDNS=true
 socks5://10.124.2.81:1080?title=us-qas-wg-socks5-302&cc=US&city=Ashburn%2C%20VA&color=2dd2d0&proxyDNS=true
 socks5://10.124.2.82:1080?title=us-qas-wg-socks5-303&cc=US&city=Ashburn%2C%20VA&color=2dd2d0&proxyDNS=true
@@ -343,7 +320,6 @@ socks5://10.124.1.134:1080?title=us-atl-wg-socks5-405&cc=US&city=Atlanta%2C%20GA
 socks5://10.124.1.135:1080?title=us-atl-wg-socks5-406&cc=US&city=Atlanta%2C%20GA&color=2dd2d0&proxyDNS=true
 socks5://10.124.1.136:1080?title=us-atl-wg-socks5-407&cc=US&city=Atlanta%2C%20GA&color=2dd2d0&proxyDNS=true
 socks5://10.124.1.137:1080?title=us-atl-wg-socks5-408&cc=US&city=Atlanta%2C%20GA&color=2dd2d0&proxyDNS=true
-socks5://10.124.0.85:1080?title=us-bos-wg-socks5-001&cc=US&city=Boston%2C%20MA&color=2dd2d0&proxyDNS=true
 socks5://10.124.0.127:1080?title=us-bos-wg-socks5-101&cc=US&city=Boston%2C%20MA&color=2dd2d0&proxyDNS=true
 socks5://10.124.0.197:1080?title=us-bos-wg-socks5-102&cc=US&city=Boston%2C%20MA&color=2dd2d0&proxyDNS=true
 socks5://10.124.0.80:1080?title=us-chi-wg-socks5-101&cc=US&city=Chicago%2C%20IL&color=2dd2d0&proxyDNS=true
@@ -374,9 +350,6 @@ socks5://10.124.0.44:1080?title=us-dal-wg-socks5-003&cc=US&city=Dallas%2C%20TX&c
 socks5://10.124.1.226:1080?title=us-dal-wg-socks5-401&cc=US&city=Dallas%2C%20TX&color=2dd2d0&proxyDNS=true
 socks5://10.124.1.225:1080?title=us-dal-wg-socks5-402&cc=US&city=Dallas%2C%20TX&color=2dd2d0&proxyDNS=true
 socks5://10.124.1.224:1080?title=us-dal-wg-socks5-403&cc=US&city=Dallas%2C%20TX&color=2dd2d0&proxyDNS=true
-socks5://10.124.1.171:1080?title=us-dal-wg-socks5-601&cc=US&city=Dallas%2C%20TX&color=2dd2d0&proxyDNS=true
-socks5://10.124.1.173:1080?title=us-dal-wg-socks5-603&cc=US&city=Dallas%2C%20TX&color=2dd2d0&proxyDNS=true
-socks5://10.124.1.174:1080?title=us-dal-wg-socks5-604&cc=US&city=Dallas%2C%20TX&color=2dd2d0&proxyDNS=true
 socks5://10.124.2.88:1080?title=us-dal-wg-socks5-701&cc=US&city=Dallas%2C%20TX&color=2dd2d0&proxyDNS=true
 socks5://10.124.2.89:1080?title=us-dal-wg-socks5-702&cc=US&city=Dallas%2C%20TX&color=2dd2d0&proxyDNS=true
 socks5://10.124.2.101:1080?title=us-dal-wg-socks5-703&cc=US&city=Dallas%2C%20TX&color=2dd2d0&proxyDNS=true
@@ -396,8 +369,6 @@ socks5://10.124.0.151:1080?title=us-den-wg-socks5-205&cc=US&city=Denver%2C%20CO&
 socks5://10.124.1.36:1080?title=us-den-wg-socks5-206&cc=US&city=Denver%2C%20CO&color=2dd2d0&proxyDNS=true
 socks5://10.124.1.37:1080?title=us-den-wg-socks5-207&cc=US&city=Denver%2C%20CO&color=2dd2d0&proxyDNS=true
 socks5://10.124.1.38:1080?title=us-den-wg-socks5-208&cc=US&city=Denver%2C%20CO&color=2dd2d0&proxyDNS=true
-socks5://10.124.0.16:1080?title=us-det-wg-socks5-001&cc=US&city=Detroit%2C%20MI&color=2dd2d0&proxyDNS=true
-socks5://10.124.0.23:1080?title=us-det-wg-socks5-002&cc=US&city=Detroit%2C%20MI&color=2dd2d0&proxyDNS=true
 socks5://10.124.1.205:1080?title=us-hou-wg-socks5-001&cc=US&city=Houston%2C%20TX&color=2dd2d0&proxyDNS=true
 socks5://10.124.1.193:1080?title=us-hou-wg-socks5-002&cc=US&city=Houston%2C%20TX&color=2dd2d0&proxyDNS=true
 socks5://10.124.1.194:1080?title=us-hou-wg-socks5-003&cc=US&city=Houston%2C%20TX&color=2dd2d0&proxyDNS=true
@@ -439,10 +410,6 @@ socks5://10.124.0.208:1080?title=us-lax-wg-socks5-605&cc=US&city=Los%20Angeles%2
 socks5://10.124.0.209:1080?title=us-lax-wg-socks5-606&cc=US&city=Los%20Angeles%2C%20CA&color=2dd2d0&proxyDNS=true
 socks5://10.124.1.128:1080?title=us-lax-wg-socks5-607&cc=US&city=Los%20Angeles%2C%20CA&color=2dd2d0&proxyDNS=true
 socks5://10.124.1.129:1080?title=us-lax-wg-socks5-608&cc=US&city=Los%20Angeles%2C%20CA&color=2dd2d0&proxyDNS=true
-socks5://10.124.1.175:1080?title=us-lax-wg-socks5-701&cc=US&city=Los%20Angeles%2C%20CA&color=2dd2d0&proxyDNS=true
-socks5://10.124.1.181:1080?title=us-lax-wg-socks5-702&cc=US&city=Los%20Angeles%2C%20CA&color=2dd2d0&proxyDNS=true
-socks5://10.124.1.176:1080?title=us-lax-wg-socks5-703&cc=US&city=Los%20Angeles%2C%20CA&color=2dd2d0&proxyDNS=true
-socks5://10.124.1.182:1080?title=us-lax-wg-socks5-704&cc=US&city=Los%20Angeles%2C%20CA&color=2dd2d0&proxyDNS=true
 socks5://10.124.0.250:1080?title=us-txc-wg-socks5-001&cc=US&city=McAllen%2C%20TX&color=2dd2d0&proxyDNS=true
 socks5://10.124.0.251:1080?title=us-txc-wg-socks5-002&cc=US&city=McAllen%2C%20TX&color=2dd2d0&proxyDNS=true
 socks5://10.124.1.204:1080?title=us-mia-wg-socks5-001&cc=US&city=Miami%2C%20FL&color=2dd2d0&proxyDNS=true
@@ -498,8 +465,6 @@ socks5://10.124.1.142:1080?title=us-slc-wg-socks5-305&cc=US&city=Salt%20Lake%20C
 socks5://10.124.1.143:1080?title=us-slc-wg-socks5-306&cc=US&city=Salt%20Lake%20City%2C%20UT&color=2dd2d0&proxyDNS=true
 socks5://10.124.1.144:1080?title=us-slc-wg-socks5-307&cc=US&city=Salt%20Lake%20City%2C%20UT&color=2dd2d0&proxyDNS=true
 socks5://10.124.1.145:1080?title=us-slc-wg-socks5-308&cc=US&city=Salt%20Lake%20City%2C%20UT&color=2dd2d0&proxyDNS=true
-socks5://10.124.1.14:1080?title=us-sfo-wg-socks5-001&cc=US&city=San%20Francisco%2C%20CA&color=2dd2d0&proxyDNS=true
-socks5://10.124.1.15:1080?title=us-sfo-wg-socks5-002&cc=US&city=San%20Francisco%2C%20CA&color=2dd2d0&proxyDNS=true
 socks5://10.124.0.107:1080?title=us-sjc-wg-socks5-001&cc=US&city=San%20Jose%2C%20CA&color=2dd2d0&proxyDNS=true
 socks5://10.124.0.160:1080?title=us-sjc-wg-socks5-002&cc=US&city=San%20Jose%2C%20CA&color=2dd2d0&proxyDNS=true
 socks5://10.124.0.161:1080?title=us-sjc-wg-socks5-003&cc=US&city=San%20Jose%2C%20CA&color=2dd2d0&proxyDNS=true
@@ -524,7 +489,5 @@ socks5://10.124.1.104:1080?title=us-sea-wg-socks5-405&cc=US&city=Seattle%2C%20WA
 socks5://10.124.1.105:1080?title=us-sea-wg-socks5-406&cc=US&city=Seattle%2C%20WA&color=2dd2d0&proxyDNS=true
 socks5://10.124.1.106:1080?title=us-sea-wg-socks5-407&cc=US&city=Seattle%2C%20WA&color=2dd2d0&proxyDNS=true
 socks5://10.124.1.107:1080?title=us-sea-wg-socks5-408&cc=US&city=Seattle%2C%20WA&color=2dd2d0&proxyDNS=true
-socks5://10.124.0.29:1080?title=us-uyk-wg-socks5-201&cc=US&city=Secaucus%2C%20NJ&color=2dd2d0&proxyDNS=true
-socks5://10.124.0.169:1080?title=us-uyk-wg-socks5-202&cc=US&city=Secaucus%2C%20NJ&color=2dd2d0&proxyDNS=true
 socks5://10.124.1.108:1080?title=us-was-wg-socks5-001&cc=US&city=Washington%20DC&color=2dd2d0&proxyDNS=true
 socks5://10.124.1.109:1080?title=us-was-wg-socks5-002&cc=US&city=Washington%20DC&color=2dd2d0&proxyDNS=true

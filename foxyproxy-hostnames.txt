@@ -22,10 +22,6 @@ socks5://au-syd-wg-socks5-101.relays.mullvad.net:1080?title=au-syd-wg-socks5-101
 socks5://au-syd-wg-socks5-102.relays.mullvad.net:1080?title=au-syd-wg-socks5-102&cc=AU&city=Sydney&color=2d48d2&proxyDNS=true
 socks5://au-syd-wg-socks5-103.relays.mullvad.net:1080?title=au-syd-wg-socks5-103&cc=AU&city=Sydney&color=2d48d2&proxyDNS=true
 socks5://au-syd-wg-socks5-104.relays.mullvad.net:1080?title=au-syd-wg-socks5-104&cc=AU&city=Sydney&color=2d48d2&proxyDNS=true
-socks5://au-syd-wg-socks5-301.relays.mullvad.net:1080?title=au-syd-wg-socks5-301&cc=AU&city=Sydney&color=2d48d2&proxyDNS=true
-socks5://au-syd-wg-socks5-302.relays.mullvad.net:1080?title=au-syd-wg-socks5-302&cc=AU&city=Sydney&color=2d48d2&proxyDNS=true
-socks5://au-syd-wg-socks5-303.relays.mullvad.net:1080?title=au-syd-wg-socks5-303&cc=AU&city=Sydney&color=2d48d2&proxyDNS=true
-socks5://au-syd-wg-socks5-304.relays.mullvad.net:1080?title=au-syd-wg-socks5-304&cc=AU&city=Sydney&color=2d48d2&proxyDNS=true
 socks5://at-vie-wg-socks5-001.relays.mullvad.net:1080?title=at-vie-wg-socks5-001&cc=AT&city=Vienna&color=78d22d&proxyDNS=true
 socks5://at-vie-wg-socks5-002.relays.mullvad.net:1080?title=at-vie-wg-socks5-002&cc=AT&city=Vienna&color=78d22d&proxyDNS=true
 socks5://at-vie-wg-socks5-003.relays.mullvad.net:1080?title=at-vie-wg-socks5-003&cc=AT&city=Vienna&color=78d22d&proxyDNS=true
@@ -38,8 +34,6 @@ socks5://br-for-wg-socks5-001.relays.mullvad.net:1080?title=br-for-wg-socks5-001
 socks5://br-for-wg-socks5-002.relays.mullvad.net:1080?title=br-for-wg-socks5-002&cc=BR&city=Fortaleza&color=2dd287&proxyDNS=true
 socks5://br-sao-wg-socks5-201.relays.mullvad.net:1080?title=br-sao-wg-socks5-201&cc=BR&city=Sao%20Paulo&color=2dd287&proxyDNS=true
 socks5://br-sao-wg-socks5-202.relays.mullvad.net:1080?title=br-sao-wg-socks5-202&cc=BR&city=Sao%20Paulo&color=2dd287&proxyDNS=true
-socks5://br-sao-wg-socks5-301.relays.mullvad.net:1080?title=br-sao-wg-socks5-301&cc=BR&city=Sao%20Paulo&color=2dd287&proxyDNS=true
-socks5://br-sao-wg-socks5-302.relays.mullvad.net:1080?title=br-sao-wg-socks5-302&cc=BR&city=Sao%20Paulo&color=2dd287&proxyDNS=true
 socks5://bg-sof-wg-socks5-001.relays.mullvad.net:1080?title=bg-sof-wg-socks5-001&cc=BG&city=Sofia&color=9ad22d&proxyDNS=true
 socks5://bg-sof-wg-socks5-002.relays.mullvad.net:1080?title=bg-sof-wg-socks5-002&cc=BG&city=Sofia&color=9ad22d&proxyDNS=true
 socks5://bg-sof-wg-socks5-003.relays.mullvad.net:1080?title=bg-sof-wg-socks5-003&cc=BG&city=Sofia&color=9ad22d&proxyDNS=true
@@ -78,8 +72,6 @@ socks5://co-bog-wg-socks5-001.relays.mullvad.net:1080?title=co-bog-wg-socks5-001
 socks5://co-bog-wg-socks5-002.relays.mullvad.net:1080?title=co-bog-wg-socks5-002&cc=CO&city=Bogota&color=a7d22d&proxyDNS=true
 socks5://hr-zag-wg-socks5-001.relays.mullvad.net:1080?title=hr-zag-wg-socks5-001&cc=HR&city=Zagreb&color=d2382d&proxyDNS=true
 socks5://hr-zag-wg-socks5-002.relays.mullvad.net:1080?title=hr-zag-wg-socks5-002&cc=HR&city=Zagreb&color=d2382d&proxyDNS=true
-socks5://cy-nic-wg-socks5-001.relays.mullvad.net:1080?title=cy-nic-wg-socks5-001&cc=CY&city=Nicosia&color=d24a2d&proxyDNS=true
-socks5://cy-nic-wg-socks5-002.relays.mullvad.net:1080?title=cy-nic-wg-socks5-002&cc=CY&city=Nicosia&color=d24a2d&proxyDNS=true
 socks5://cz-prg-wg-socks5-101.relays.mullvad.net:1080?title=cz-prg-wg-socks5-101&cc=CZ&city=Prague&color=2dd27a&proxyDNS=true
 socks5://cz-prg-wg-socks5-103.relays.mullvad.net:1080?title=cz-prg-wg-socks5-103&cc=CZ&city=Prague&color=2dd27a&proxyDNS=true
 socks5://cz-prg-wg-socks5-201.relays.mullvad.net:1080?title=cz-prg-wg-socks5-201&cc=CZ&city=Prague&color=2dd27a&proxyDNS=true
@@ -102,8 +94,6 @@ socks5://fi-hel-wg-socks5-104.relays.mullvad.net:1080?title=fi-hel-wg-socks5-104
 socks5://fi-hel-wg-socks5-201.relays.mullvad.net:1080?title=fi-hel-wg-socks5-201&cc=FI&city=Helsinki&color=592dd2&proxyDNS=true
 socks5://fi-hel-wg-socks5-202.relays.mullvad.net:1080?title=fi-hel-wg-socks5-202&cc=FI&city=Helsinki&color=592dd2&proxyDNS=true
 socks5://fi-hel-wg-socks5-203.relays.mullvad.net:1080?title=fi-hel-wg-socks5-203&cc=FI&city=Helsinki&color=592dd2&proxyDNS=true
-socks5://fr-bod-wg-socks5-001.relays.mullvad.net:1080?title=fr-bod-wg-socks5-001&cc=FR&city=Bordeaux&color=d2c12d&proxyDNS=true
-socks5://fr-bod-wg-socks5-002.relays.mullvad.net:1080?title=fr-bod-wg-socks5-002&cc=FR&city=Bordeaux&color=d2c12d&proxyDNS=true
 socks5://fr-mrs-wg-socks5-001.relays.mullvad.net:1080?title=fr-mrs-wg-socks5-001&cc=FR&city=Marseille&color=d2c12d&proxyDNS=true
 socks5://fr-mrs-wg-socks5-002.relays.mullvad.net:1080?title=fr-mrs-wg-socks5-002&cc=FR&city=Marseille&color=d2c12d&proxyDNS=true
 socks5://fr-par-wg-socks5-001.relays.mullvad.net:1080?title=fr-par-wg-socks5-001&cc=FR&city=Paris&color=d2c12d&proxyDNS=true
@@ -190,7 +180,6 @@ socks5://nl-ams-wg-socks5-203.relays.mullvad.net:1080?title=nl-ams-wg-socks5-203
 socks5://nl-ams-wg-socks5-301.relays.mullvad.net:1080?title=nl-ams-wg-socks5-301&cc=NL&city=Amsterdam&color=47d22d&proxyDNS=true
 socks5://nl-ams-wg-socks5-302.relays.mullvad.net:1080?title=nl-ams-wg-socks5-302&cc=NL&city=Amsterdam&color=47d22d&proxyDNS=true
 socks5://nl-ams-wg-socks5-303.relays.mullvad.net:1080?title=nl-ams-wg-socks5-303&cc=NL&city=Amsterdam&color=47d22d&proxyDNS=true
-socks5://nl-ams-wg-socks5-402.relays.mullvad.net:1080?title=nl-ams-wg-socks5-402&cc=NL&city=Amsterdam&color=47d22d&proxyDNS=true
 socks5://nz-akl-wg-socks5-301.relays.mullvad.net:1080?title=nz-akl-wg-socks5-301&cc=NZ&city=Auckland&color=2d39d2&proxyDNS=true
 socks5://nz-akl-wg-socks5-302.relays.mullvad.net:1080?title=nz-akl-wg-socks5-302&cc=NZ&city=Auckland&color=2d39d2&proxyDNS=true
 socks5://nz-akl-wg-socks5-303.relays.mullvad.net:1080?title=nz-akl-wg-socks5-303&cc=NZ&city=Auckland&color=2d39d2&proxyDNS=true
@@ -217,7 +206,6 @@ socks5://pl-waw-wg-socks5-201.relays.mullvad.net:1080?title=pl-waw-wg-socks5-201
 socks5://pl-waw-wg-socks5-202.relays.mullvad.net:1080?title=pl-waw-wg-socks5-202&cc=PL&city=Warsaw&color=d0d22d&proxyDNS=true
 socks5://pt-lis-wg-socks5-201.relays.mullvad.net:1080?title=pt-lis-wg-socks5-201&cc=PT&city=Lisbon&color=99d22d&proxyDNS=true
 socks5://pt-lis-wg-socks5-202.relays.mullvad.net:1080?title=pt-lis-wg-socks5-202&cc=PT&city=Lisbon&color=99d22d&proxyDNS=true
-socks5://pt-lis-wg-socks5-301.relays.mullvad.net:1080?title=pt-lis-wg-socks5-301&cc=PT&city=Lisbon&color=99d22d&proxyDNS=true
 socks5://ro-buh-wg-socks5-011.relays.mullvad.net:1080?title=ro-buh-wg-socks5-011&cc=RO&city=Bucharest&color=c8d22d&proxyDNS=true
 socks5://ro-buh-wg-socks5-012.relays.mullvad.net:1080?title=ro-buh-wg-socks5-012&cc=RO&city=Bucharest&color=c8d22d&proxyDNS=true
 socks5://ro-buh-wg-socks5-013.relays.mullvad.net:1080?title=ro-buh-wg-socks5-013&cc=RO&city=Bucharest&color=c8d22d&proxyDNS=true
@@ -231,12 +219,8 @@ socks5://sg-sin-wg-socks5-102.relays.mullvad.net:1080?title=sg-sin-wg-socks5-102
 socks5://sg-sin-wg-socks5-103.relays.mullvad.net:1080?title=sg-sin-wg-socks5-103&cc=SG&city=Singapore&color=d2612d&proxyDNS=true
 socks5://sk-bts-wg-socks5-001.relays.mullvad.net:1080?title=sk-bts-wg-socks5-001&cc=SK&city=Bratislava&color=2d83d2&proxyDNS=true
 socks5://sk-bts-wg-socks5-002.relays.mullvad.net:1080?title=sk-bts-wg-socks5-002&cc=SK&city=Bratislava&color=2d83d2&proxyDNS=true
-socks5://si-lju-wg-socks5-001.relays.mullvad.net:1080?title=si-lju-wg-socks5-001&cc=SI&city=Ljubljana&color=c12dd2&proxyDNS=true
-socks5://si-lju-wg-socks5-002.relays.mullvad.net:1080?title=si-lju-wg-socks5-002&cc=SI&city=Ljubljana&color=c12dd2&proxyDNS=true
 socks5://za-jnb-wg-socks5-001.relays.mullvad.net:1080?title=za-jnb-wg-socks5-001&cc=ZA&city=Johannesburg&color=63d22d&proxyDNS=true
 socks5://za-jnb-wg-socks5-002.relays.mullvad.net:1080?title=za-jnb-wg-socks5-002&cc=ZA&city=Johannesburg&color=63d22d&proxyDNS=true
-socks5://es-bcn-wg-socks5-001.relays.mullvad.net:1080?title=es-bcn-wg-socks5-001&cc=ES&city=Barcelona&color=2d6fd2&proxyDNS=true
-socks5://es-bcn-wg-socks5-002.relays.mullvad.net:1080?title=es-bcn-wg-socks5-002&cc=ES&city=Barcelona&color=2d6fd2&proxyDNS=true
 socks5://es-bcn-wg-socks5-101.relays.mullvad.net:1080?title=es-bcn-wg-socks5-101&cc=ES&city=Barcelona&color=2d6fd2&proxyDNS=true
 socks5://es-bcn-wg-socks5-102.relays.mullvad.net:1080?title=es-bcn-wg-socks5-102&cc=ES&city=Barcelona&color=2d6fd2&proxyDNS=true
 socks5://es-bcn-wg-socks5-103.relays.mullvad.net:1080?title=es-bcn-wg-socks5-103&cc=ES&city=Barcelona&color=2d6fd2&proxyDNS=true
@@ -245,8 +229,6 @@ socks5://es-mad-wg-socks5-102.relays.mullvad.net:1080?title=es-mad-wg-socks5-102
 socks5://es-mad-wg-socks5-203.relays.mullvad.net:1080?title=es-mad-wg-socks5-203&cc=ES&city=Madrid&color=2d6fd2&proxyDNS=true
 socks5://es-mad-wg-socks5-204.relays.mullvad.net:1080?title=es-mad-wg-socks5-204&cc=ES&city=Madrid&color=2d6fd2&proxyDNS=true
 socks5://es-mad-wg-socks5-205.relays.mullvad.net:1080?title=es-mad-wg-socks5-205&cc=ES&city=Madrid&color=2d6fd2&proxyDNS=true
-socks5://es-vlc-wg-socks5-001.relays.mullvad.net:1080?title=es-vlc-wg-socks5-001&cc=ES&city=Valencia&color=2d6fd2&proxyDNS=true
-socks5://es-vlc-wg-socks5-002.relays.mullvad.net:1080?title=es-vlc-wg-socks5-002&cc=ES&city=Valencia&color=2d6fd2&proxyDNS=true
 socks5://se-got-wg-socks5-001.relays.mullvad.net:1080?title=se-got-wg-socks5-001&cc=SE&city=Gothenburg&color=59d22d&proxyDNS=true
 socks5://se-got-wg-socks5-002.relays.mullvad.net:1080?title=se-got-wg-socks5-002&cc=SE&city=Gothenburg&color=59d22d&proxyDNS=true
 socks5://se-got-wg-socks5-003.relays.mullvad.net:1080?title=se-got-wg-socks5-003&cc=SE&city=Gothenburg&color=59d22d&proxyDNS=true
@@ -298,8 +280,6 @@ socks5://th-bkk-wg-socks5-001.relays.mullvad.net:1080?title=th-bkk-wg-socks5-001
 socks5://th-bkk-wg-socks5-002.relays.mullvad.net:1080?title=th-bkk-wg-socks5-002&cc=TH&city=Bangkok&color=2dd24c&proxyDNS=true
 socks5://tr-ist-wg-socks5-001.relays.mullvad.net:1080?title=tr-ist-wg-socks5-001&cc=TR&city=Istanbul&color=c0d22d&proxyDNS=true
 socks5://tr-ist-wg-socks5-002.relays.mullvad.net:1080?title=tr-ist-wg-socks5-002&cc=TR&city=Istanbul&color=c0d22d&proxyDNS=true
-socks5://gb-glw-wg-socks5-001.relays.mullvad.net:1080?title=gb-glw-wg-socks5-001&cc=GB&city=Glasgow&color=d22d4c&proxyDNS=true
-socks5://gb-glw-wg-socks5-002.relays.mullvad.net:1080?title=gb-glw-wg-socks5-002&cc=GB&city=Glasgow&color=d22d4c&proxyDNS=true
 socks5://gb-lon-wg-socks5-001.relays.mullvad.net:1080?title=gb-lon-wg-socks5-001&cc=GB&city=London&color=d22d4c&proxyDNS=true
 socks5://gb-lon-wg-socks5-002.relays.mullvad.net:1080?title=gb-lon-wg-socks5-002&cc=GB&city=London&color=d22d4c&proxyDNS=true
 socks5://gb-lon-wg-socks5-003.relays.mullvad.net:1080?title=gb-lon-wg-socks5-003&cc=GB&city=London&color=d22d4c&proxyDNS=true
@@ -322,9 +302,6 @@ socks5://ua-iev-wg-socks5-002.relays.mullvad.net:1080?title=ua-iev-wg-socks5-002
 socks5://us-qas-wg-socks5-101.relays.mullvad.net:1080?title=us-qas-wg-socks5-101&cc=US&city=Ashburn%2C%20VA&color=2dd2d0&proxyDNS=true
 socks5://us-qas-wg-socks5-102.relays.mullvad.net:1080?title=us-qas-wg-socks5-102&cc=US&city=Ashburn%2C%20VA&color=2dd2d0&proxyDNS=true
 socks5://us-qas-wg-socks5-103.relays.mullvad.net:1080?title=us-qas-wg-socks5-103&cc=US&city=Ashburn%2C%20VA&color=2dd2d0&proxyDNS=true
-socks5://us-qas-wg-socks5-201.relays.mullvad.net:1080?title=us-qas-wg-socks5-201&cc=US&city=Ashburn%2C%20VA&color=2dd2d0&proxyDNS=true
-socks5://us-qas-wg-socks5-203.relays.mullvad.net:1080?title=us-qas-wg-socks5-203&cc=US&city=Ashburn%2C%20VA&color=2dd2d0&proxyDNS=true
-socks5://us-qas-wg-socks5-204.relays.mullvad.net:1080?title=us-qas-wg-socks5-204&cc=US&city=Ashburn%2C%20VA&color=2dd2d0&proxyDNS=true
 socks5://us-qas-wg-socks5-301.relays.mullvad.net:1080?title=us-qas-wg-socks5-301&cc=US&city=Ashburn%2C%20VA&color=2dd2d0&proxyDNS=true
 socks5://us-qas-wg-socks5-302.relays.mullvad.net:1080?title=us-qas-wg-socks5-302&cc=US&city=Ashburn%2C%20VA&color=2dd2d0&proxyDNS=true
 socks5://us-qas-wg-socks5-303.relays.mullvad.net:1080?title=us-qas-wg-socks5-303&cc=US&city=Ashburn%2C%20VA&color=2dd2d0&proxyDNS=true
@@ -343,7 +320,6 @@ socks5://us-atl-wg-socks5-405.relays.mullvad.net:1080?title=us-atl-wg-socks5-405
 socks5://us-atl-wg-socks5-406.relays.mullvad.net:1080?title=us-atl-wg-socks5-406&cc=US&city=Atlanta%2C%20GA&color=2dd2d0&proxyDNS=true
 socks5://us-atl-wg-socks5-407.relays.mullvad.net:1080?title=us-atl-wg-socks5-407&cc=US&city=Atlanta%2C%20GA&color=2dd2d0&proxyDNS=true
 socks5://us-atl-wg-socks5-408.relays.mullvad.net:1080?title=us-atl-wg-socks5-408&cc=US&city=Atlanta%2C%20GA&color=2dd2d0&proxyDNS=true
-socks5://us-bos-wg-socks5-001.relays.mullvad.net:1080?title=us-bos-wg-socks5-001&cc=US&city=Boston%2C%20MA&color=2dd2d0&proxyDNS=true
 socks5://us-bos-wg-socks5-101.relays.mullvad.net:1080?title=us-bos-wg-socks5-101&cc=US&city=Boston%2C%20MA&color=2dd2d0&proxyDNS=true
 socks5://us-bos-wg-socks5-102.relays.mullvad.net:1080?title=us-bos-wg-socks5-102&cc=US&city=Boston%2C%20MA&color=2dd2d0&proxyDNS=true
 socks5://us-chi-wg-socks5-101.relays.mullvad.net:1080?title=us-chi-wg-socks5-101&cc=US&city=Chicago%2C%20IL&color=2dd2d0&proxyDNS=true
@@ -374,9 +350,6 @@ socks5://us-dal-wg-socks5-003.relays.mullvad.net:1080?title=us-dal-wg-socks5-003
 socks5://us-dal-wg-socks5-401.relays.mullvad.net:1080?title=us-dal-wg-socks5-401&cc=US&city=Dallas%2C%20TX&color=2dd2d0&proxyDNS=true
 socks5://us-dal-wg-socks5-402.relays.mullvad.net:1080?title=us-dal-wg-socks5-402&cc=US&city=Dallas%2C%20TX&color=2dd2d0&proxyDNS=true
 socks5://us-dal-wg-socks5-403.relays.mullvad.net:1080?title=us-dal-wg-socks5-403&cc=US&city=Dallas%2C%20TX&color=2dd2d0&proxyDNS=true
-socks5://us-dal-wg-socks5-601.relays.mullvad.net:1080?title=us-dal-wg-socks5-601&cc=US&city=Dallas%2C%20TX&color=2dd2d0&proxyDNS=true
-socks5://us-dal-wg-socks5-603.relays.mullvad.net:1080?title=us-dal-wg-socks5-603&cc=US&city=Dallas%2C%20TX&color=2dd2d0&proxyDNS=true
-socks5://us-dal-wg-socks5-604.relays.mullvad.net:1080?title=us-dal-wg-socks5-604&cc=US&city=Dallas%2C%20TX&color=2dd2d0&proxyDNS=true
 socks5://us-dal-wg-socks5-701.relays.mullvad.net:1080?title=us-dal-wg-socks5-701&cc=US&city=Dallas%2C%20TX&color=2dd2d0&proxyDNS=true
 socks5://us-dal-wg-socks5-702.relays.mullvad.net:1080?title=us-dal-wg-socks5-702&cc=US&city=Dallas%2C%20TX&color=2dd2d0&proxyDNS=true
 socks5://us-dal-wg-socks5-703.relays.mullvad.net:1080?title=us-dal-wg-socks5-703&cc=US&city=Dallas%2C%20TX&color=2dd2d0&proxyDNS=true
@@ -396,8 +369,6 @@ socks5://us-den-wg-socks5-205.relays.mullvad.net:1080?title=us-den-wg-socks5-205
 socks5://us-den-wg-socks5-206.relays.mullvad.net:1080?title=us-den-wg-socks5-206&cc=US&city=Denver%2C%20CO&color=2dd2d0&proxyDNS=true
 socks5://us-den-wg-socks5-207.relays.mullvad.net:1080?title=us-den-wg-socks5-207&cc=US&city=Denver%2C%20CO&color=2dd2d0&proxyDNS=true
 socks5://us-den-wg-socks5-208.relays.mullvad.net:1080?title=us-den-wg-socks5-208&cc=US&city=Denver%2C%20CO&color=2dd2d0&proxyDNS=true
-socks5://us-det-wg-socks5-001.relays.mullvad.net:1080?title=us-det-wg-socks5-001&cc=US&city=Detroit%2C%20MI&color=2dd2d0&proxyDNS=true
-socks5://us-det-wg-socks5-002.relays.mullvad.net:1080?title=us-det-wg-socks5-002&cc=US&city=Detroit%2C%20MI&color=2dd2d0&proxyDNS=true
 socks5://us-hou-wg-socks5-001.relays.mullvad.net:1080?title=us-hou-wg-socks5-001&cc=US&city=Houston%2C%20TX&color=2dd2d0&proxyDNS=true
 socks5://us-hou-wg-socks5-002.relays.mullvad.net:1080?title=us-hou-wg-socks5-002&cc=US&city=Houston%2C%20TX&color=2dd2d0&proxyDNS=true
 socks5://us-hou-wg-socks5-003.relays.mullvad.net:1080?title=us-hou-wg-socks5-003&cc=US&city=Houston%2C%20TX&color=2dd2d0&proxyDNS=true
@@ -439,10 +410,6 @@ socks5://us-lax-wg-socks5-605.relays.mullvad.net:1080?title=us-lax-wg-socks5-605
 socks5://us-lax-wg-socks5-606.relays.mullvad.net:1080?title=us-lax-wg-socks5-606&cc=US&city=Los%20Angeles%2C%20CA&color=2dd2d0&proxyDNS=true
 socks5://us-lax-wg-socks5-607.relays.mullvad.net:1080?title=us-lax-wg-socks5-607&cc=US&city=Los%20Angeles%2C%20CA&color=2dd2d0&proxyDNS=true
 socks5://us-lax-wg-socks5-608.relays.mullvad.net:1080?title=us-lax-wg-socks5-608&cc=US&city=Los%20Angeles%2C%20CA&color=2dd2d0&proxyDNS=true
-socks5://us-lax-wg-socks5-701.relays.mullvad.net:1080?title=us-lax-wg-socks5-701&cc=US&city=Los%20Angeles%2C%20CA&color=2dd2d0&proxyDNS=true
-socks5://us-lax-wg-socks5-702.relays.mullvad.net:1080?title=us-lax-wg-socks5-702&cc=US&city=Los%20Angeles%2C%20CA&color=2dd2d0&proxyDNS=true
-socks5://us-lax-wg-socks5-703.relays.mullvad.net:1080?title=us-lax-wg-socks5-703&cc=US&city=Los%20Angeles%2C%20CA&color=2dd2d0&proxyDNS=true
-socks5://us-lax-wg-socks5-704.relays.mullvad.net:1080?title=us-lax-wg-socks5-704&cc=US&city=Los%20Angeles%2C%20CA&color=2dd2d0&proxyDNS=true
 socks5://us-txc-wg-socks5-001.relays.mullvad.net:1080?title=us-txc-wg-socks5-001&cc=US&city=McAllen%2C%20TX&color=2dd2d0&proxyDNS=true
 socks5://us-txc-wg-socks5-002.relays.mullvad.net:1080?title=us-txc-wg-socks5-002&cc=US&city=McAllen%2C%20TX&color=2dd2d0&proxyDNS=true
 socks5://us-mia-wg-socks5-001.relays.mullvad.net:1080?title=us-mia-wg-socks5-001&cc=US&city=Miami%2C%20FL&color=2dd2d0&proxyDNS=true
@@ -498,8 +465,6 @@ socks5://us-slc-wg-socks5-305.relays.mullvad.net:1080?title=us-slc-wg-socks5-305
 socks5://us-slc-wg-socks5-306.relays.mullvad.net:1080?title=us-slc-wg-socks5-306&cc=US&city=Salt%20Lake%20City%2C%20UT&color=2dd2d0&proxyDNS=true
 socks5://us-slc-wg-socks5-307.relays.mullvad.net:1080?title=us-slc-wg-socks5-307&cc=US&city=Salt%20Lake%20City%2C%20UT&color=2dd2d0&proxyDNS=true
 socks5://us-slc-wg-socks5-308.relays.mullvad.net:1080?title=us-slc-wg-socks5-308&cc=US&city=Salt%20Lake%20City%2C%20UT&color=2dd2d0&proxyDNS=true
-socks5://us-sfo-wg-socks5-001.relays.mullvad.net:1080?title=us-sfo-wg-socks5-001&cc=US&city=San%20Francisco%2C%20CA&color=2dd2d0&proxyDNS=true
-socks5://us-sfo-wg-socks5-002.relays.mullvad.net:1080?title=us-sfo-wg-socks5-002&cc=US&city=San%20Francisco%2C%20CA&color=2dd2d0&proxyDNS=true
 socks5://us-sjc-wg-socks5-001.relays.mullvad.net:1080?title=us-sjc-wg-socks5-001&cc=US&city=San%20Jose%2C%20CA&color=2dd2d0&proxyDNS=true
 socks5://us-sjc-wg-socks5-002.relays.mullvad.net:1080?title=us-sjc-wg-socks5-002&cc=US&city=San%20Jose%2C%20CA&color=2dd2d0&proxyDNS=true
 socks5://us-sjc-wg-socks5-003.relays.mullvad.net:1080?title=us-sjc-wg-socks5-003&cc=US&city=San%20Jose%2C%20CA&color=2dd2d0&proxyDNS=true
@@ -524,7 +489,5 @@ socks5://us-sea-wg-socks5-405.relays.mullvad.net:1080?title=us-sea-wg-socks5-405
 socks5://us-sea-wg-socks5-406.relays.mullvad.net:1080?title=us-sea-wg-socks5-406&cc=US&city=Seattle%2C%20WA&color=2dd2d0&proxyDNS=true
 socks5://us-sea-wg-socks5-407.relays.mullvad.net:1080?title=us-sea-wg-socks5-407&cc=US&city=Seattle%2C%20WA&color=2dd2d0&proxyDNS=true
 socks5://us-sea-wg-socks5-408.relays.mullvad.net:1080?title=us-sea-wg-socks5-408&cc=US&city=Seattle%2C%20WA&color=2dd2d0&proxyDNS=true
-socks5://us-uyk-wg-socks5-201.relays.mullvad.net:1080?title=us-uyk-wg-socks5-201&cc=US&city=Secaucus%2C%20NJ&color=2dd2d0&proxyDNS=true
-socks5://us-uyk-wg-socks5-202.relays.mullvad.net:1080?title=us-uyk-wg-socks5-202&cc=US&city=Secaucus%2C%20NJ&color=2dd2d0&proxyDNS=true
 socks5://us-was-wg-socks5-001.relays.mullvad.net:1080?title=us-was-wg-socks5-001&cc=US&city=Washington%20DC&color=2dd2d0&proxyDNS=true
 socks5://us-was-wg-socks5-002.relays.mullvad.net:1080?title=us-was-wg-socks5-002&cc=US&city=Washington%20DC&color=2dd2d0&proxyDNS=true
