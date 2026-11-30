@@ -1,4 +1,4 @@
-Mullvad SOCKS5 proxies: 492 (active relays, resolved names)
+Mullvad SOCKS5 proxies: 489 (active relays, resolved names)
 Reachable only through a Mullvad VPN connection.
 
 flag  country         city                socks5        port  hostname                                 relay          ipv4_in          ipv6_in                    speed  owned  provider
@@ -95,9 +95,6 @@ flag  country         city                socks5        port  hostname          
 🇫🇮    Finland         Helsinki            10.124.2.54   1080  fi-hel-wg-socks5-102.relays.mullvad.net  fi-hel-wg-102  193.138.7.157    2a02:ed04:3581:2::f001     10     yes    Blix
 🇫🇮    Finland         Helsinki            10.124.2.55   1080  fi-hel-wg-socks5-103.relays.mullvad.net  fi-hel-wg-103  193.138.7.177    2a02:ed04:3581:3::f001     10     yes    Blix
 🇫🇮    Finland         Helsinki            10.124.2.56   1080  fi-hel-wg-socks5-104.relays.mullvad.net  fi-hel-wg-104  193.138.7.197    2a02:ed04:3581:4::f001     10     yes    Blix
-🇫🇮    Finland         Helsinki            10.124.0.155  1080  fi-hel-wg-socks5-201.relays.mullvad.net  fi-hel-wg-201  185.65.133.5     2a03:1b20:d:f011:1::f001   40     yes    31173
-🇫🇮    Finland         Helsinki            10.124.0.194  1080  fi-hel-wg-socks5-202.relays.mullvad.net  fi-hel-wg-202  185.65.133.85    2a03:1b20:d:f011:2::f001   40     yes    31173
-🇫🇮    Finland         Helsinki            10.124.0.210  1080  fi-hel-wg-socks5-203.relays.mullvad.net  fi-hel-wg-203  185.65.133.165   2a03:1b20:d:f011:3::f001   40     yes    31173
 🇫🇷    France          Marseille           10.124.0.45   1080  fr-mrs-wg-socks5-001.relays.mullvad.net  fr-mrs-wg-001  138.199.15.162   2a02:6ea0:dc05::a15f       10     no     DataPacket
 🇫🇷    France          Marseille           10.124.1.183  1080  fr-mrs-wg-socks5-002.relays.mullvad.net  fr-mrs-wg-002  138.199.15.146   2a02:6ea0:dc06::a16f       10     no     DataPacket
 🇫🇷    France          Paris               10.124.0.116  1080  fr-par-wg-socks5-001.relays.mullvad.net  fr-par-wg-001  193.32.126.66    2a03:1b20:9:f011::a01f     20     yes    31173
