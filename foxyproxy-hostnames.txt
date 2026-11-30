@@ -119,7 +119,6 @@ socks5://de-fra-wg-socks5-001.relays.mullvad.net:1080?title=de-fra-wg-socks5-001
 socks5://de-fra-wg-socks5-002.relays.mullvad.net:1080?title=de-fra-wg-socks5-002&cc=DE&city=Frankfurt&color=39d22d&proxyDNS=true
 socks5://de-fra-wg-socks5-003.relays.mullvad.net:1080?title=de-fra-wg-socks5-003&cc=DE&city=Frankfurt&color=39d22d&proxyDNS=true
 socks5://de-fra-wg-socks5-004.relays.mullvad.net:1080?title=de-fra-wg-socks5-004&cc=DE&city=Frankfurt&color=39d22d&proxyDNS=true
-socks5://de-fra-wg-socks5-005.relays.mullvad.net:1080?title=de-fra-wg-socks5-005&cc=DE&city=Frankfurt&color=39d22d&proxyDNS=true
 socks5://de-fra-wg-socks5-101.relays.mullvad.net:1080?title=de-fra-wg-socks5-101&cc=DE&city=Frankfurt&color=39d22d&proxyDNS=true
 socks5://de-fra-wg-socks5-103.relays.mullvad.net:1080?title=de-fra-wg-socks5-103&cc=DE&city=Frankfurt&color=39d22d&proxyDNS=true
 socks5://de-fra-wg-socks5-104.relays.mullvad.net:1080?title=de-fra-wg-socks5-104&cc=DE&city=Frankfurt&color=39d22d&proxyDNS=true

@@ -1,4 +1,4 @@
-Mullvad SOCKS5 proxies: 493 (active relays, resolved names)
+Mullvad SOCKS5 proxies: 492 (active relays, resolved names)
 Reachable only through a Mullvad VPN connection.
 
 flag  country         city                socks5        port  hostname                                 relay          ipv4_in          ipv6_in                    speed  owned  provider
@@ -123,7 +123,6 @@ flag  country         city                socks5        port  hostname          
 🇩🇪    Germany         Frankfurt           10.124.0.54   1080  de-fra-wg-socks5-002.relays.mullvad.net  de-fra-wg-002  185.213.155.74   2a03:1b20:6:f011::f101     20     yes    31173
 🇩🇪    Germany         Frankfurt           10.124.1.23   1080  de-fra-wg-socks5-003.relays.mullvad.net  de-fra-wg-003  185.209.196.73   2a03:1b20:6:f011::f201     20     yes    31173
 🇩🇪    Germany         Frankfurt           10.124.1.26   1080  de-fra-wg-socks5-004.relays.mullvad.net  de-fra-wg-004  185.209.196.74   2a03:1b20:6:f011::f301     20     yes    31173
-🇩🇪    Germany         Frankfurt           10.124.0.240  1080  de-fra-wg-socks5-005.relays.mullvad.net  de-fra-wg-005  185.209.196.75   2a03:1b20:6:f011::f401     20     yes    31173
 🇩🇪    Germany         Frankfurt           10.124.1.238  1080  de-fra-wg-socks5-101.relays.mullvad.net  de-fra-wg-101  146.70.117.2     2001:ac8:20:269::f001      20     no     M247
 🇩🇪    Germany         Frankfurt           10.124.1.241  1080  de-fra-wg-socks5-103.relays.mullvad.net  de-fra-wg-103  135.136.19.2     2001:ac8:20:271::f001      20     no     M247
 🇩🇪    Germany         Frankfurt           10.124.1.242  1080  de-fra-wg-socks5-104.relays.mullvad.net  de-fra-wg-104  135.136.19.130   2001:ac8:20:272::f001      20     no     M247
