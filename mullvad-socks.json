@@ -4302,24 +4302,6 @@
     "flag": "🇸🇪"
   },
   {
-    "relay": "se-mma-wg-005",
-    "socks_name": "se-mma-wg-socks5-005.relays.mullvad.net",
-    "socks_port": 1080,
-    "country_code": "SE",
-    "country_name": "Sweden",
-    "city_code": "mma",
-    "city_name": "Malmö",
-    "ipv4_addr_in": "193.138.218.82",
-    "ipv6_addr_in": "2a03:1b20:1:f410::a17f",
-    "provider": "31173",
-    "owned": true,
-    "speed": 10,
-    "socks_ip": "10.124.0.185",
-    "alias": "se-mma-005.mullvad.home",
-    "reachable": null,
-    "flag": "🇸🇪"
-  },
-  {
     "relay": "se-mma-wg-011",
     "socks_name": "se-mma-wg-socks5-011.relays.mullvad.net",
     "socks_port": 1080,
