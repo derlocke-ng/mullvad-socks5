@@ -91,9 +91,6 @@ socks5://10.124.2.53:1080?title=fi-hel-wg-socks5-101&cc=FI&city=Helsinki&color=5
 socks5://10.124.2.54:1080?title=fi-hel-wg-socks5-102&cc=FI&city=Helsinki&color=592dd2&proxyDNS=true
 socks5://10.124.2.55:1080?title=fi-hel-wg-socks5-103&cc=FI&city=Helsinki&color=592dd2&proxyDNS=true
 socks5://10.124.2.56:1080?title=fi-hel-wg-socks5-104&cc=FI&city=Helsinki&color=592dd2&proxyDNS=true
-socks5://10.124.0.155:1080?title=fi-hel-wg-socks5-201&cc=FI&city=Helsinki&color=592dd2&proxyDNS=true
-socks5://10.124.0.194:1080?title=fi-hel-wg-socks5-202&cc=FI&city=Helsinki&color=592dd2&proxyDNS=true
-socks5://10.124.0.210:1080?title=fi-hel-wg-socks5-203&cc=FI&city=Helsinki&color=592dd2&proxyDNS=true
 socks5://10.124.0.45:1080?title=fr-mrs-wg-socks5-001&cc=FR&city=Marseille&color=d2c12d&proxyDNS=true
 socks5://10.124.1.183:1080?title=fr-mrs-wg-socks5-002&cc=FR&city=Marseille&color=d2c12d&proxyDNS=true
 socks5://10.124.0.116:1080?title=fr-par-wg-socks5-001&cc=FR&city=Paris&color=d2c12d&proxyDNS=true
@@ -159,6 +156,8 @@ socks5://10.124.0.56:1080?title=jp-osa-wg-socks5-101&cc=JP&city=Osaka&color=d29a
 socks5://10.124.0.136:1080?title=jp-osa-wg-socks5-102&cc=JP&city=Osaka&color=d29a2d&proxyDNS=true
 socks5://10.124.0.237:1080?title=jp-osa-wg-socks5-103&cc=JP&city=Osaka&color=d29a2d&proxyDNS=true
 socks5://10.124.1.218:1080?title=jp-tyo-wg-socks5-001&cc=JP&city=Tokyo&color=d29a2d&proxyDNS=true
+socks5://10.124.0.201:1080?title=jp-tyo-wg-socks5-101&cc=JP&city=Tokyo&color=d29a2d&proxyDNS=true
+socks5://10.124.0.229:1080?title=jp-tyo-wg-socks5-102&cc=JP&city=Tokyo&color=d29a2d&proxyDNS=true
 socks5://10.124.1.118:1080?title=jp-tyo-wg-socks5-201&cc=JP&city=Tokyo&color=d29a2d&proxyDNS=true
 socks5://10.124.1.119:1080?title=jp-tyo-wg-socks5-202&cc=JP&city=Tokyo&color=d29a2d&proxyDNS=true
 socks5://10.124.1.120:1080?title=jp-tyo-wg-socks5-203&cc=JP&city=Tokyo&color=d29a2d&proxyDNS=true
@@ -295,6 +294,8 @@ socks5://10.124.1.86:1080?title=gb-lon-wg-socks5-306&cc=GB&city=London&color=d22
 socks5://10.124.1.117:1080?title=gb-lon-wg-socks5-308&cc=GB&city=London&color=d22d4c&proxyDNS=true
 socks5://10.124.0.31:1080?title=gb-mnc-wg-socks5-001&cc=GB&city=Manchester&color=d22d4c&proxyDNS=true
 socks5://10.124.0.32:1080?title=gb-mnc-wg-socks5-002&cc=GB&city=Manchester&color=d22d4c&proxyDNS=true
+socks5://10.124.0.34:1080?title=gb-mnc-wg-socks5-003&cc=GB&city=Manchester&color=d22d4c&proxyDNS=true
+socks5://10.124.0.88:1080?title=gb-mnc-wg-socks5-004&cc=GB&city=Manchester&color=d22d4c&proxyDNS=true
 socks5://10.124.1.163:1080?title=gb-mnc-wg-socks5-202&cc=GB&city=Manchester&color=d22d4c&proxyDNS=true
 socks5://10.124.0.25:1080?title=ua-iev-wg-socks5-001&cc=UA&city=Kyiv&color=2d58d2&proxyDNS=true
 socks5://10.124.0.195:1080?title=ua-iev-wg-socks5-002&cc=UA&city=Kyiv&color=2d58d2&proxyDNS=true

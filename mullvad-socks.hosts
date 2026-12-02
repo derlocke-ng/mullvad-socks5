@@ -137,9 +137,6 @@
 10.124.2.54 fi-hel-wg-socks5-102.relays.mullvad.net
 10.124.2.55 fi-hel-wg-socks5-103.relays.mullvad.net
 10.124.2.56 fi-hel-wg-socks5-104.relays.mullvad.net
-10.124.0.155 fi-hel-wg-socks5-201.relays.mullvad.net
-10.124.0.194 fi-hel-wg-socks5-202.relays.mullvad.net
-10.124.0.210 fi-hel-wg-socks5-203.relays.mullvad.net
 10.124.0.45 fr-mrs-wg-socks5-001.relays.mullvad.net
 10.124.1.183 fr-mrs-wg-socks5-002.relays.mullvad.net
 10.124.0.116 fr-par-wg-socks5-001.relays.mullvad.net
@@ -167,6 +164,8 @@
 10.124.1.117 gb-lon-wg-socks5-308.relays.mullvad.net
 10.124.0.31 gb-mnc-wg-socks5-001.relays.mullvad.net
 10.124.0.32 gb-mnc-wg-socks5-002.relays.mullvad.net
+10.124.0.34 gb-mnc-wg-socks5-003.relays.mullvad.net
+10.124.0.88 gb-mnc-wg-socks5-004.relays.mullvad.net
 10.124.1.163 gb-mnc-wg-socks5-202.relays.mullvad.net
 10.124.0.159 gr-ath-wg-socks5-101.relays.mullvad.net
 10.124.0.166 gr-ath-wg-socks5-102.relays.mullvad.net
@@ -201,6 +200,8 @@
 10.124.0.136 jp-osa-wg-socks5-102.relays.mullvad.net
 10.124.0.237 jp-osa-wg-socks5-103.relays.mullvad.net
 10.124.1.218 jp-tyo-wg-socks5-001.relays.mullvad.net
+10.124.0.201 jp-tyo-wg-socks5-101.relays.mullvad.net
+10.124.0.229 jp-tyo-wg-socks5-102.relays.mullvad.net
 10.124.1.118 jp-tyo-wg-socks5-201.relays.mullvad.net
 10.124.1.119 jp-tyo-wg-socks5-202.relays.mullvad.net
 10.124.1.120 jp-tyo-wg-socks5-203.relays.mullvad.net
@@ -629,9 +630,6 @@
 10.124.2.54 fi-hel-102.mullvad.home
 10.124.2.55 fi-hel-103.mullvad.home
 10.124.2.56 fi-hel-104.mullvad.home
-10.124.0.155 fi-hel-201.mullvad.home
-10.124.0.194 fi-hel-202.mullvad.home
-10.124.0.210 fi-hel-203.mullvad.home
 10.124.0.45 fr-mrs-001.mullvad.home
 10.124.1.183 fr-mrs-002.mullvad.home
 10.124.0.116 fr-par-001.mullvad.home
@@ -659,6 +657,8 @@
 10.124.1.117 gb-lon-308.mullvad.home
 10.124.0.31 gb-mnc-001.mullvad.home
 10.124.0.32 gb-mnc-002.mullvad.home
+10.124.0.34 gb-mnc-003.mullvad.home
+10.124.0.88 gb-mnc-004.mullvad.home
 10.124.1.163 gb-mnc-202.mullvad.home
 10.124.0.159 gr-ath-101.mullvad.home
 10.124.0.166 gr-ath-102.mullvad.home
@@ -693,6 +693,8 @@
 10.124.0.136 jp-osa-102.mullvad.home
 10.124.0.237 jp-osa-103.mullvad.home
 10.124.1.218 jp-tyo-001.mullvad.home
+10.124.0.201 jp-tyo-101.mullvad.home
+10.124.0.229 jp-tyo-102.mullvad.home
 10.124.1.118 jp-tyo-201.mullvad.home
 10.124.1.119 jp-tyo-202.mullvad.home
 10.124.1.120 jp-tyo-203.mullvad.home

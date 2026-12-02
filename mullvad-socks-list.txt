@@ -1,4 +1,4 @@
-Mullvad SOCKS5 proxies: 492 (active relays, resolved names)
+Mullvad SOCKS5 proxies: 493 (active relays, resolved names)
 Reachable only through a Mullvad VPN connection.
 
 flag  country         city                socks5        port  hostname                                 relay          ipv4_in          ipv6_in                    speed  owned  provider
@@ -95,9 +95,6 @@ flag  country         city                socks5        port  hostname          
 🇫🇮    Finland         Helsinki            10.124.2.54   1080  fi-hel-wg-socks5-102.relays.mullvad.net  fi-hel-wg-102  193.138.7.157    2a02:ed04:3581:2::f001     10     yes    Blix
 🇫🇮    Finland         Helsinki            10.124.2.55   1080  fi-hel-wg-socks5-103.relays.mullvad.net  fi-hel-wg-103  193.138.7.177    2a02:ed04:3581:3::f001     10     yes    Blix
 🇫🇮    Finland         Helsinki            10.124.2.56   1080  fi-hel-wg-socks5-104.relays.mullvad.net  fi-hel-wg-104  193.138.7.197    2a02:ed04:3581:4::f001     10     yes    Blix
-🇫🇮    Finland         Helsinki            10.124.0.155  1080  fi-hel-wg-socks5-201.relays.mullvad.net  fi-hel-wg-201  185.65.133.5     2a03:1b20:d:f011:1::f001   40     yes    31173
-🇫🇮    Finland         Helsinki            10.124.0.194  1080  fi-hel-wg-socks5-202.relays.mullvad.net  fi-hel-wg-202  185.65.133.85    2a03:1b20:d:f011:2::f001   40     yes    31173
-🇫🇮    Finland         Helsinki            10.124.0.210  1080  fi-hel-wg-socks5-203.relays.mullvad.net  fi-hel-wg-203  185.65.133.165   2a03:1b20:d:f011:3::f001   40     yes    31173
 🇫🇷    France          Marseille           10.124.0.45   1080  fr-mrs-wg-socks5-001.relays.mullvad.net  fr-mrs-wg-001  138.199.15.162   2a02:6ea0:dc05::a15f       10     no     DataPacket
 🇫🇷    France          Marseille           10.124.1.183  1080  fr-mrs-wg-socks5-002.relays.mullvad.net  fr-mrs-wg-002  138.199.15.146   2a02:6ea0:dc06::a16f       10     no     DataPacket
 🇫🇷    France          Paris               10.124.0.116  1080  fr-par-wg-socks5-001.relays.mullvad.net  fr-par-wg-001  193.32.126.66    2a03:1b20:9:f011::a01f     20     yes    31173
@@ -163,6 +160,8 @@ flag  country         city                socks5        port  hostname          
 🇯🇵    Japan           Osaka               10.124.0.136  1080  jp-osa-wg-socks5-102.relays.mullvad.net  jp-osa-wg-102  194.127.166.81   2a07:d883:600:2::f001      100    yes    xtom
 🇯🇵    Japan           Osaka               10.124.0.237  1080  jp-osa-wg-socks5-103.relays.mullvad.net  jp-osa-wg-103  194.127.166.161  2a07:d883:600:3::f001      100    yes    xtom
 🇯🇵    Japan           Tokyo               10.124.1.218  1080  jp-tyo-wg-socks5-001.relays.mullvad.net  jp-tyo-wg-001  138.199.21.239   2a02:6ea0:d31c::a15f       10     no     DataPacket
+🇯🇵    Japan           Tokyo               10.124.0.201  1080  jp-tyo-wg-socks5-101.relays.mullvad.net  jp-tyo-wg-101  185.254.75.2     2403:fbc0:7000::1:f001     100    yes    xtom
+🇯🇵    Japan           Tokyo               10.124.0.229  1080  jp-tyo-wg-socks5-102.relays.mullvad.net  jp-tyo-wg-102  194.36.25.2      2403:fbc0:7000::2:f001     100    yes    xtom
 🇯🇵    Japan           Tokyo               10.124.1.118  1080  jp-tyo-wg-socks5-201.relays.mullvad.net  jp-tyo-wg-201  146.70.201.2     2001:ac8:40:13::f001       20     no     M247
 🇯🇵    Japan           Tokyo               10.124.1.119  1080  jp-tyo-wg-socks5-202.relays.mullvad.net  jp-tyo-wg-202  146.70.201.130   2001:ac8:40:14::f001       20     no     M247
 🇯🇵    Japan           Tokyo               10.124.1.120  1080  jp-tyo-wg-socks5-203.relays.mullvad.net  jp-tyo-wg-203  135.136.55.2     2001:ac8:40:1d::f001       20     no     M247
@@ -299,6 +298,8 @@ flag  country         city                socks5        port  hostname          
 🇬🇧    UK              London              10.124.1.117  1080  gb-lon-wg-socks5-308.relays.mullvad.net  gb-lon-wg-308  135.136.58.130   2a04:9dc0:18:73::f001      29     no     M247
 🇬🇧    UK              Manchester          10.124.0.31   1080  gb-mnc-wg-socks5-001.relays.mullvad.net  gb-mnc-wg-001  146.70.132.2     2001:ac8:8b:104::f001      20     no     M247
 🇬🇧    UK              Manchester          10.124.0.32   1080  gb-mnc-wg-socks5-002.relays.mullvad.net  gb-mnc-wg-002  135.136.22.2     2001:ac8:8b:105::f001      20     no     M247
+🇬🇧    UK              Manchester          10.124.0.34   1080  gb-mnc-wg-socks5-003.relays.mullvad.net  gb-mnc-wg-003  135.136.22.130   2001:ac8:8b:106::f001      20     no     M247
+🇬🇧    UK              Manchester          10.124.0.88   1080  gb-mnc-wg-socks5-004.relays.mullvad.net  gb-mnc-wg-004  135.136.21.2     2001:ac8:8b:107::f001      20     no     M247
 🇬🇧    UK              Manchester          10.124.1.163  1080  gb-mnc-wg-socks5-202.relays.mullvad.net  gb-mnc-wg-202  167.160.13.127   2a03:ee40:3304::f101       10     no     Veloxserv
 🇺🇦    Ukraine         Kyiv                10.124.0.25   1080  ua-iev-wg-socks5-001.relays.mullvad.net  ua-iev-wg-001  149.102.240.79   2a02:6ea0:e109:2::a01f     10     no     DataPacket
 🇺🇦    Ukraine         Kyiv                10.124.0.195  1080  ua-iev-wg-socks5-002.relays.mullvad.net  ua-iev-wg-002  149.102.240.66   2a02:6ea0:e109:1::a02f     10     no     DataPacket
