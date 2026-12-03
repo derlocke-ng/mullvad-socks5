@@ -449,6 +449,9 @@ socks5://10.124.1.150:1080?title=us-phx-wg-socks5-205&cc=US&city=Phoenix%2C%20AZ
 socks5://10.124.1.151:1080?title=us-phx-wg-socks5-206&cc=US&city=Phoenix%2C%20AZ&color=2dd2d0&proxyDNS=true
 socks5://10.124.1.152:1080?title=us-phx-wg-socks5-207&cc=US&city=Phoenix%2C%20AZ&color=2dd2d0&proxyDNS=true
 socks5://10.124.1.153:1080?title=us-phx-wg-socks5-208&cc=US&city=Phoenix%2C%20AZ&color=2dd2d0&proxyDNS=true
+socks5://10.124.0.1:1080?title=us-pdx-wg-socks5-001&cc=US&city=Portland%2C%20OR&color=2dd2d0&proxyDNS=true
+socks5://10.124.0.230:1080?title=us-pdx-wg-socks5-002&cc=US&city=Portland%2C%20OR&color=2dd2d0&proxyDNS=true
+socks5://10.124.0.238:1080?title=us-pdx-wg-socks5-003&cc=US&city=Portland%2C%20OR&color=2dd2d0&proxyDNS=true
 socks5://10.124.1.41:1080?title=us-rag-wg-socks5-201&cc=US&city=Raleigh%2C%20NC&color=2dd2d0&proxyDNS=true
 socks5://10.124.1.42:1080?title=us-rag-wg-socks5-202&cc=US&city=Raleigh%2C%20NC&color=2dd2d0&proxyDNS=true
 socks5://10.124.1.43:1080?title=us-rag-wg-socks5-203&cc=US&city=Raleigh%2C%20NC&color=2dd2d0&proxyDNS=true

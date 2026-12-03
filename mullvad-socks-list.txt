@@ -1,4 +1,4 @@
-Mullvad SOCKS5 proxies: 492 (active relays, resolved names)
+Mullvad SOCKS5 proxies: 495 (active relays, resolved names)
 Reachable only through a Mullvad VPN connection.
 
 flag  country         city                socks5        port  hostname                                 relay          ipv4_in          ipv6_in                    speed  owned  provider
@@ -453,6 +453,9 @@ flag  country         city                socks5        port  hostname          
 🇺🇸    USA             Phoenix, AZ         10.124.1.151  1080  us-phx-wg-socks5-206.relays.mullvad.net  us-phx-wg-206  23.234.90.127    2607:9000:700:46::f001     10     no     Tzulo
 🇺🇸    USA             Phoenix, AZ         10.124.1.152  1080  us-phx-wg-socks5-207.relays.mullvad.net  us-phx-wg-207  23.234.91.3      2607:9000:700:47::f001     10     no     Tzulo
 🇺🇸    USA             Phoenix, AZ         10.124.1.153  1080  us-phx-wg-socks5-208.relays.mullvad.net  us-phx-wg-208  23.234.91.127    2607:9000:700:48::f001     10     no     Tzulo
+🇺🇸    USA             Portland, OR        10.124.0.1    1080  us-pdx-wg-socks5-001.relays.mullvad.net  us-pdx-wg-001  23.167.56.2      2602:f9cb::1:f001          100    yes    xtom
+🇺🇸    USA             Portland, OR        10.124.0.230  1080  us-pdx-wg-socks5-002.relays.mullvad.net  us-pdx-wg-002  23.166.200.3     2602:f9cb::2:f001          100    yes    xtom
+🇺🇸    USA             Portland, OR        10.124.0.238  1080  us-pdx-wg-socks5-003.relays.mullvad.net  us-pdx-wg-003  23.167.40.2      2602:f9cb::3:f001          100    yes    xtom
 🇺🇸    USA             Raleigh, NC         10.124.1.41   1080  us-rag-wg-socks5-201.relays.mullvad.net  us-rag-wg-201  23.234.76.2      2607:9000:4000:31::f001    10     no     Tzulo
 🇺🇸    USA             Raleigh, NC         10.124.1.42   1080  us-rag-wg-socks5-202.relays.mullvad.net  us-rag-wg-202  23.234.76.127    2607:9000:4000:32::f001    10     no     Tzulo
 🇺🇸    USA             Raleigh, NC         10.124.1.43   1080  us-rag-wg-socks5-203.relays.mullvad.net  us-rag-wg-203  23.234.77.2      2607:9000:4000:33::f001    10     no     Tzulo

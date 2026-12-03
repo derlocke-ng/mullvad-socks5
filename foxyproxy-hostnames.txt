@@ -449,6 +449,9 @@ socks5://us-phx-wg-socks5-205.relays.mullvad.net:1080?title=us-phx-wg-socks5-205
 socks5://us-phx-wg-socks5-206.relays.mullvad.net:1080?title=us-phx-wg-socks5-206&cc=US&city=Phoenix%2C%20AZ&color=2dd2d0&proxyDNS=true
 socks5://us-phx-wg-socks5-207.relays.mullvad.net:1080?title=us-phx-wg-socks5-207&cc=US&city=Phoenix%2C%20AZ&color=2dd2d0&proxyDNS=true
 socks5://us-phx-wg-socks5-208.relays.mullvad.net:1080?title=us-phx-wg-socks5-208&cc=US&city=Phoenix%2C%20AZ&color=2dd2d0&proxyDNS=true
+socks5://us-pdx-wg-socks5-001.relays.mullvad.net:1080?title=us-pdx-wg-socks5-001&cc=US&city=Portland%2C%20OR&color=2dd2d0&proxyDNS=true
+socks5://us-pdx-wg-socks5-002.relays.mullvad.net:1080?title=us-pdx-wg-socks5-002&cc=US&city=Portland%2C%20OR&color=2dd2d0&proxyDNS=true
+socks5://us-pdx-wg-socks5-003.relays.mullvad.net:1080?title=us-pdx-wg-socks5-003&cc=US&city=Portland%2C%20OR&color=2dd2d0&proxyDNS=true
 socks5://us-rag-wg-socks5-201.relays.mullvad.net:1080?title=us-rag-wg-socks5-201&cc=US&city=Raleigh%2C%20NC&color=2dd2d0&proxyDNS=true
 socks5://us-rag-wg-socks5-202.relays.mullvad.net:1080?title=us-rag-wg-socks5-202&cc=US&city=Raleigh%2C%20NC&color=2dd2d0&proxyDNS=true
 socks5://us-rag-wg-socks5-203.relays.mullvad.net:1080?title=us-rag-wg-socks5-203&cc=US&city=Raleigh%2C%20NC&color=2dd2d0&proxyDNS=true
