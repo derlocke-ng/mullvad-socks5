@@ -333,9 +333,6 @@
 10.124.2.77 us-chi-wg-socks5-314.relays.mullvad.net
 10.124.2.78 us-chi-wg-socks5-315.relays.mullvad.net
 10.124.2.79 us-chi-wg-socks5-316.relays.mullvad.net
-10.124.0.27 us-dal-wg-socks5-001.relays.mullvad.net
-10.124.0.43 us-dal-wg-socks5-002.relays.mullvad.net
-10.124.0.44 us-dal-wg-socks5-003.relays.mullvad.net
 10.124.1.226 us-dal-wg-socks5-401.relays.mullvad.net
 10.124.1.225 us-dal-wg-socks5-402.relays.mullvad.net
 10.124.1.224 us-dal-wg-socks5-403.relays.mullvad.net
@@ -828,9 +825,6 @@
 10.124.2.77 us-chi-314.mullvad.home
 10.124.2.78 us-chi-315.mullvad.home
 10.124.2.79 us-chi-316.mullvad.home
-10.124.0.27 us-dal-001.mullvad.home
-10.124.0.43 us-dal-002.mullvad.home
-10.124.0.44 us-dal-003.mullvad.home
 10.124.1.226 us-dal-401.mullvad.home
 10.124.1.225 us-dal-402.mullvad.home
 10.124.1.224 us-dal-403.mullvad.home
