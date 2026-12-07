@@ -1,4 +1,4 @@
-Mullvad SOCKS5 proxies: 497 (active relays, resolved names)
+Mullvad SOCKS5 proxies: 502 (active relays, resolved names)
 Reachable only through a Mullvad VPN connection.
 
 flag  country         city                socks5        port  hostname                                 relay          ipv4_in          ipv6_in                    speed  owned  provider
@@ -98,6 +98,8 @@ flag  country         city                socks5        port  hostname          
 🇫🇮    Finland         Helsinki            10.124.0.155  1080  fi-hel-wg-socks5-201.relays.mullvad.net  fi-hel-wg-201  185.65.133.5     2a03:1b20:d:f011:1::f001   40     yes    31173
 🇫🇮    Finland         Helsinki            10.124.0.194  1080  fi-hel-wg-socks5-202.relays.mullvad.net  fi-hel-wg-202  185.65.133.85    2a03:1b20:d:f011:2::f001   40     yes    31173
 🇫🇮    Finland         Helsinki            10.124.0.210  1080  fi-hel-wg-socks5-203.relays.mullvad.net  fi-hel-wg-203  185.65.133.165   2a03:1b20:d:f011:3::f001   40     yes    31173
+🇫🇷    France          Bordeaux            10.124.1.63   1080  fr-bod-wg-socks5-001.relays.mullvad.net  fr-bod-wg-001  134.49.82.3      2a07:bdc6::1:f001          10     no     Eisenia
+🇫🇷    France          Bordeaux            10.124.1.64   1080  fr-bod-wg-socks5-002.relays.mullvad.net  fr-bod-wg-002  134.49.82.126    2a07:bdc6::2:f001          10     no     Eisenia
 🇫🇷    France          Marseille           10.124.0.45   1080  fr-mrs-wg-socks5-001.relays.mullvad.net  fr-mrs-wg-001  138.199.15.162   2a02:6ea0:dc05::a15f       10     no     DataPacket
 🇫🇷    France          Marseille           10.124.1.183  1080  fr-mrs-wg-socks5-002.relays.mullvad.net  fr-mrs-wg-002  138.199.15.146   2a02:6ea0:dc06::a16f       10     no     DataPacket
 🇫🇷    France          Paris               10.124.0.116  1080  fr-par-wg-socks5-001.relays.mullvad.net  fr-par-wg-001  193.32.126.66    2a03:1b20:9:f011::a01f     20     yes    31173
@@ -447,6 +449,9 @@ flag  country         city                socks5        port  hostname          
 🇺🇸    USA             New York, NY        10.124.1.29   1080  us-nyc-wg-socks5-806.relays.mullvad.net  us-nyc-wg-806  23.234.102.127   2607:9000:a000:36::f001    10     no     Tzulo
 🇺🇸    USA             New York, NY        10.124.1.165  1080  us-nyc-wg-socks5-807.relays.mullvad.net  us-nyc-wg-807  23.234.103.3     2607:9000:a000:37::f001    10     no     Tzulo
 🇺🇸    USA             New York, NY        10.124.1.166  1080  us-nyc-wg-socks5-808.relays.mullvad.net  us-nyc-wg-808  23.234.103.127   2607:9000:a000:38::f001    10     no     Tzulo
+🇺🇸    USA             Oklahoma City, OK   10.124.0.27   1080  us-okc-wg-socks5-001.relays.mullvad.net  us-okc-wg-001  23.165.232.2     2602:f9d5::1:f001          100    yes    xtom
+🇺🇸    USA             Oklahoma City, OK   10.124.0.43   1080  us-okc-wg-socks5-002.relays.mullvad.net  us-okc-wg-002  23.166.8.2       2602:f9d5::2:f001          100    yes    xtom
+🇺🇸    USA             Oklahoma City, OK   10.124.0.44   1080  us-okc-wg-socks5-003.relays.mullvad.net  us-okc-wg-003  142.249.242.2    2602:f9d5::3:f001          100    yes    xtom
 🇺🇸    USA             Phoenix, AZ         10.124.1.146  1080  us-phx-wg-socks5-201.relays.mullvad.net  us-phx-wg-201  23.234.88.3      2607:9000:700:41::f001     10     no     Tzulo
 🇺🇸    USA             Phoenix, AZ         10.124.1.147  1080  us-phx-wg-socks5-202.relays.mullvad.net  us-phx-wg-202  23.234.88.127    2607:9000:700:42::f001     10     no     Tzulo
 🇺🇸    USA             Phoenix, AZ         10.124.1.148  1080  us-phx-wg-socks5-203.relays.mullvad.net  us-phx-wg-203  23.234.89.3      2607:9000:700:43::f001     10     no     Tzulo
