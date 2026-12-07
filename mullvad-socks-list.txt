@@ -1,4 +1,4 @@
-Mullvad SOCKS5 proxies: 492 (active relays, resolved names)
+Mullvad SOCKS5 proxies: 497 (active relays, resolved names)
 Reachable only through a Mullvad VPN connection.
 
 flag  country         city                socks5        port  hostname                                 relay          ipv4_in          ipv6_in                    speed  owned  provider
@@ -95,6 +95,9 @@ flag  country         city                socks5        port  hostname          
 🇫🇮    Finland         Helsinki            10.124.2.54   1080  fi-hel-wg-socks5-102.relays.mullvad.net  fi-hel-wg-102  193.138.7.157    2a02:ed04:3581:2::f001     10     yes    Blix
 🇫🇮    Finland         Helsinki            10.124.2.55   1080  fi-hel-wg-socks5-103.relays.mullvad.net  fi-hel-wg-103  193.138.7.177    2a02:ed04:3581:3::f001     10     yes    Blix
 🇫🇮    Finland         Helsinki            10.124.2.56   1080  fi-hel-wg-socks5-104.relays.mullvad.net  fi-hel-wg-104  193.138.7.197    2a02:ed04:3581:4::f001     10     yes    Blix
+🇫🇮    Finland         Helsinki            10.124.0.155  1080  fi-hel-wg-socks5-201.relays.mullvad.net  fi-hel-wg-201  185.65.133.5     2a03:1b20:d:f011:1::f001   40     yes    31173
+🇫🇮    Finland         Helsinki            10.124.0.194  1080  fi-hel-wg-socks5-202.relays.mullvad.net  fi-hel-wg-202  185.65.133.85    2a03:1b20:d:f011:2::f001   40     yes    31173
+🇫🇮    Finland         Helsinki            10.124.0.210  1080  fi-hel-wg-socks5-203.relays.mullvad.net  fi-hel-wg-203  185.65.133.165   2a03:1b20:d:f011:3::f001   40     yes    31173
 🇫🇷    France          Marseille           10.124.0.45   1080  fr-mrs-wg-socks5-001.relays.mullvad.net  fr-mrs-wg-001  138.199.15.162   2a02:6ea0:dc05::a15f       10     no     DataPacket
 🇫🇷    France          Marseille           10.124.1.183  1080  fr-mrs-wg-socks5-002.relays.mullvad.net  fr-mrs-wg-002  138.199.15.146   2a02:6ea0:dc06::a16f       10     no     DataPacket
 🇫🇷    France          Paris               10.124.0.116  1080  fr-par-wg-socks5-001.relays.mullvad.net  fr-par-wg-001  193.32.126.66    2a03:1b20:9:f011::a01f     20     yes    31173
@@ -347,6 +350,8 @@ flag  country         city                socks5        port  hostname          
 🇺🇸    USA             Chicago, IL         10.124.2.77   1080  us-chi-wg-socks5-314.relays.mullvad.net  us-chi-wg-314  173.249.254.127  2607:9000:100:46::f001     20     no     Tzulo
 🇺🇸    USA             Chicago, IL         10.124.2.78   1080  us-chi-wg-socks5-315.relays.mullvad.net  us-chi-wg-315  173.249.255.2    2607:9000:100:47::f001     20     no     Tzulo
 🇺🇸    USA             Chicago, IL         10.124.2.79   1080  us-chi-wg-socks5-316.relays.mullvad.net  us-chi-wg-316  173.249.255.127  2607:9000:100:48::f001     20     no     Tzulo
+🇺🇸    USA             Dallas, TX          10.124.0.142  1080  us-dal-wg-socks5-001.relays.mullvad.net  us-dal-wg-001  146.70.211.130   2001:ac8:9a:75::f001       20     no     M247
+🇺🇸    USA             Dallas, TX          10.124.0.200  1080  us-dal-wg-socks5-003.relays.mullvad.net  us-dal-wg-003  135.136.101.2    2001:ac8:9a:82::f001       20     no     M247
 🇺🇸    USA             Dallas, TX          10.124.1.226  1080  us-dal-wg-socks5-401.relays.mullvad.net  us-dal-wg-401  37.19.200.156    2a02:6ea0:d20c:3::b72f     10     no     DataPacket
 🇺🇸    USA             Dallas, TX          10.124.1.225  1080  us-dal-wg-socks5-402.relays.mullvad.net  us-dal-wg-402  37.19.200.143    2a02:6ea0:d20c:2::b71f     10     no     DataPacket
 🇺🇸    USA             Dallas, TX          10.124.1.224  1080  us-dal-wg-socks5-403.relays.mullvad.net  us-dal-wg-403  37.19.200.130    2a02:6ea0:d20c:1::f001     10     no     DataPacket
