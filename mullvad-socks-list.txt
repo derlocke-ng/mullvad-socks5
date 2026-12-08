@@ -1,4 +1,4 @@
-Mullvad SOCKS5 proxies: 501 (active relays, resolved names)
+Mullvad SOCKS5 proxies: 503 (active relays, resolved names)
 Reachable only through a Mullvad VPN connection.
 
 flag  country         city                socks5        port  hostname                                 relay          ipv4_in          ipv6_in                    speed  owned  provider
@@ -99,7 +99,6 @@ flag  country         city                socks5        port  hostname          
 🇫🇮    Finland         Helsinki            10.124.0.194  1080  fi-hel-wg-socks5-202.relays.mullvad.net  fi-hel-wg-202  185.65.133.85    2a03:1b20:d:f011:2::f001   40     yes    31173
 🇫🇮    Finland         Helsinki            10.124.0.210  1080  fi-hel-wg-socks5-203.relays.mullvad.net  fi-hel-wg-203  185.65.133.165   2a03:1b20:d:f011:3::f001   40     yes    31173
 🇫🇷    France          Bordeaux            10.124.1.63   1080  fr-bod-wg-socks5-001.relays.mullvad.net  fr-bod-wg-001  134.49.82.3      2a07:bdc6::1:f001          10     no     Eisenia
-🇫🇷    France          Bordeaux            10.124.1.64   1080  fr-bod-wg-socks5-002.relays.mullvad.net  fr-bod-wg-002  134.49.82.126    2a07:bdc6::2:f001          10     no     Eisenia
 🇫🇷    France          Marseille           10.124.0.45   1080  fr-mrs-wg-socks5-001.relays.mullvad.net  fr-mrs-wg-001  138.199.15.162   2a02:6ea0:dc05::a15f       10     no     DataPacket
 🇫🇷    France          Paris               10.124.0.116  1080  fr-par-wg-socks5-001.relays.mullvad.net  fr-par-wg-001  193.32.126.66    2a03:1b20:9:f011::a01f     20     yes    31173
 🇫🇷    France          Paris               10.124.0.117  1080  fr-par-wg-socks5-002.relays.mullvad.net  fr-par-wg-002  193.32.126.67    2a03:1b20:9:f011::f101     20     yes    31173
@@ -205,6 +204,9 @@ flag  country         city                socks5        port  hostname          
 🇵🇪    Peru            Lima                10.124.1.82   1080  pe-lim-wg-socks5-002.relays.mullvad.net  pe-lim-wg-002  95.173.223.159   2a02:6ea0:5500:2::f001     10     no     DataPacket
 🇵🇭    Philippines     Manila              10.124.0.145  1080  ph-mnl-wg-socks5-001.relays.mullvad.net  ph-mnl-wg-001  129.227.118.162  2602:ffe4:c06:11e::f001    10     no     Zenlayer
 🇵🇭    Philippines     Manila              10.124.0.146  1080  ph-mnl-wg-socks5-002.relays.mullvad.net  ph-mnl-wg-002  156.59.127.194   2602:ffe4:c06:11e::f101    10     no     Zenlayer
+🇵🇱    Poland          Warsaw              10.124.1.30   1080  pl-waw-wg-socks5-001.relays.mullvad.net  pl-waw-wg-001  92.118.189.2     2a07:d883:706::1:f001      100    yes    xtom
+🇵🇱    Poland          Warsaw              10.124.1.31   1080  pl-waw-wg-socks5-002.relays.mullvad.net  pl-waw-wg-002  92.118.191.2     2a07:d883:706::2:f001      100    yes    xtom
+🇵🇱    Poland          Warsaw              10.124.1.32   1080  pl-waw-wg-socks5-003.relays.mullvad.net  pl-waw-wg-003  45.136.184.3     2a07:d883:706::3:f001      100    yes    xtom
 🇵🇱    Poland          Warsaw              10.124.1.219  1080  pl-waw-wg-socks5-101.relays.mullvad.net  pl-waw-wg-101  45.134.212.66    2a02:6ea0:ce08:1::f001     10     no     DataPacket
 🇵🇱    Poland          Warsaw              10.124.1.220  1080  pl-waw-wg-socks5-102.relays.mullvad.net  pl-waw-wg-102  45.134.212.79    2a02:6ea0:ce08:2::a06f     10     no     DataPacket
 🇵🇱    Poland          Warsaw              10.124.1.221  1080  pl-waw-wg-socks5-103.relays.mullvad.net  pl-waw-wg-103  45.134.212.92    2a02:6ea0:ce08:3::a07f     10     no     DataPacket

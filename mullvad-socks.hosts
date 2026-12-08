@@ -141,7 +141,6 @@
 10.124.0.194 fi-hel-wg-socks5-202.relays.mullvad.net
 10.124.0.210 fi-hel-wg-socks5-203.relays.mullvad.net
 10.124.1.63 fr-bod-wg-socks5-001.relays.mullvad.net
-10.124.1.64 fr-bod-wg-socks5-002.relays.mullvad.net
 10.124.0.45 fr-mrs-wg-socks5-001.relays.mullvad.net
 10.124.0.116 fr-par-wg-socks5-001.relays.mullvad.net
 10.124.0.117 fr-par-wg-socks5-002.relays.mullvad.net
@@ -245,6 +244,9 @@
 10.124.1.82 pe-lim-wg-socks5-002.relays.mullvad.net
 10.124.0.145 ph-mnl-wg-socks5-001.relays.mullvad.net
 10.124.0.146 ph-mnl-wg-socks5-002.relays.mullvad.net
+10.124.1.30 pl-waw-wg-socks5-001.relays.mullvad.net
+10.124.1.31 pl-waw-wg-socks5-002.relays.mullvad.net
+10.124.1.32 pl-waw-wg-socks5-003.relays.mullvad.net
 10.124.1.219 pl-waw-wg-socks5-101.relays.mullvad.net
 10.124.1.220 pl-waw-wg-socks5-102.relays.mullvad.net
 10.124.1.221 pl-waw-wg-socks5-103.relays.mullvad.net
@@ -642,7 +644,6 @@
 10.124.0.194 fi-hel-202.mullvad.home
 10.124.0.210 fi-hel-203.mullvad.home
 10.124.1.63 fr-bod-001.mullvad.home
-10.124.1.64 fr-bod-002.mullvad.home
 10.124.0.45 fr-mrs-001.mullvad.home
 10.124.0.116 fr-par-001.mullvad.home
 10.124.0.117 fr-par-002.mullvad.home
@@ -746,6 +747,9 @@
 10.124.1.82 pe-lim-002.mullvad.home
 10.124.0.145 ph-mnl-001.mullvad.home
 10.124.0.146 ph-mnl-002.mullvad.home
+10.124.1.30 pl-waw-001.mullvad.home
+10.124.1.31 pl-waw-002.mullvad.home
+10.124.1.32 pl-waw-003.mullvad.home
 10.124.1.219 pl-waw-101.mullvad.home
 10.124.1.220 pl-waw-102.mullvad.home
 10.124.1.221 pl-waw-103.mullvad.home

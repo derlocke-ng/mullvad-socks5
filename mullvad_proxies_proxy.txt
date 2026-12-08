@@ -95,7 +95,6 @@ socks5://10.124.0.155:1080?title=fi-hel-wg-socks5-201&cc=FI&city=Helsinki&color=
 socks5://10.124.0.194:1080?title=fi-hel-wg-socks5-202&cc=FI&city=Helsinki&color=592dd2&proxyDNS=true
 socks5://10.124.0.210:1080?title=fi-hel-wg-socks5-203&cc=FI&city=Helsinki&color=592dd2&proxyDNS=true
 socks5://10.124.1.63:1080?title=fr-bod-wg-socks5-001&cc=FR&city=Bordeaux&color=d2c12d&proxyDNS=true
-socks5://10.124.1.64:1080?title=fr-bod-wg-socks5-002&cc=FR&city=Bordeaux&color=d2c12d&proxyDNS=true
 socks5://10.124.0.45:1080?title=fr-mrs-wg-socks5-001&cc=FR&city=Marseille&color=d2c12d&proxyDNS=true
 socks5://10.124.0.116:1080?title=fr-par-wg-socks5-001&cc=FR&city=Paris&color=d2c12d&proxyDNS=true
 socks5://10.124.0.117:1080?title=fr-par-wg-socks5-002&cc=FR&city=Paris&color=d2c12d&proxyDNS=true
@@ -201,6 +200,9 @@ socks5://10.124.1.81:1080?title=pe-lim-wg-socks5-001&cc=PE&city=Lima&color=2dd2c
 socks5://10.124.1.82:1080?title=pe-lim-wg-socks5-002&cc=PE&city=Lima&color=2dd2cd&proxyDNS=true
 socks5://10.124.0.145:1080?title=ph-mnl-wg-socks5-001&cc=PH&city=Manila&color=2d46d2&proxyDNS=true
 socks5://10.124.0.146:1080?title=ph-mnl-wg-socks5-002&cc=PH&city=Manila&color=2d46d2&proxyDNS=true
+socks5://10.124.1.30:1080?title=pl-waw-wg-socks5-001&cc=PL&city=Warsaw&color=d0d22d&proxyDNS=true
+socks5://10.124.1.31:1080?title=pl-waw-wg-socks5-002&cc=PL&city=Warsaw&color=d0d22d&proxyDNS=true
+socks5://10.124.1.32:1080?title=pl-waw-wg-socks5-003&cc=PL&city=Warsaw&color=d0d22d&proxyDNS=true
 socks5://10.124.1.219:1080?title=pl-waw-wg-socks5-101&cc=PL&city=Warsaw&color=d0d22d&proxyDNS=true
 socks5://10.124.1.220:1080?title=pl-waw-wg-socks5-102&cc=PL&city=Warsaw&color=d0d22d&proxyDNS=true
 socks5://10.124.1.221:1080?title=pl-waw-wg-socks5-103&cc=PL&city=Warsaw&color=d0d22d&proxyDNS=true
