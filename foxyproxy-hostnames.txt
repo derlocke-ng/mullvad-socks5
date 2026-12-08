@@ -95,6 +95,7 @@ socks5://fi-hel-wg-socks5-201.relays.mullvad.net:1080?title=fi-hel-wg-socks5-201
 socks5://fi-hel-wg-socks5-202.relays.mullvad.net:1080?title=fi-hel-wg-socks5-202&cc=FI&city=Helsinki&color=592dd2&proxyDNS=true
 socks5://fi-hel-wg-socks5-203.relays.mullvad.net:1080?title=fi-hel-wg-socks5-203&cc=FI&city=Helsinki&color=592dd2&proxyDNS=true
 socks5://fr-bod-wg-socks5-001.relays.mullvad.net:1080?title=fr-bod-wg-socks5-001&cc=FR&city=Bordeaux&color=d2c12d&proxyDNS=true
+socks5://fr-bod-wg-socks5-002.relays.mullvad.net:1080?title=fr-bod-wg-socks5-002&cc=FR&city=Bordeaux&color=d2c12d&proxyDNS=true
 socks5://fr-mrs-wg-socks5-001.relays.mullvad.net:1080?title=fr-mrs-wg-socks5-001&cc=FR&city=Marseille&color=d2c12d&proxyDNS=true
 socks5://fr-par-wg-socks5-001.relays.mullvad.net:1080?title=fr-par-wg-socks5-001&cc=FR&city=Paris&color=d2c12d&proxyDNS=true
 socks5://fr-par-wg-socks5-002.relays.mullvad.net:1080?title=fr-par-wg-socks5-002&cc=FR&city=Paris&color=d2c12d&proxyDNS=true
@@ -233,6 +234,8 @@ socks5://es-mad-wg-socks5-102.relays.mullvad.net:1080?title=es-mad-wg-socks5-102
 socks5://es-mad-wg-socks5-203.relays.mullvad.net:1080?title=es-mad-wg-socks5-203&cc=ES&city=Madrid&color=2d6fd2&proxyDNS=true
 socks5://es-mad-wg-socks5-204.relays.mullvad.net:1080?title=es-mad-wg-socks5-204&cc=ES&city=Madrid&color=2d6fd2&proxyDNS=true
 socks5://es-mad-wg-socks5-205.relays.mullvad.net:1080?title=es-mad-wg-socks5-205&cc=ES&city=Madrid&color=2d6fd2&proxyDNS=true
+socks5://es-vlc-wg-socks5-001.relays.mullvad.net:1080?title=es-vlc-wg-socks5-001&cc=ES&city=Valencia&color=2d6fd2&proxyDNS=true
+socks5://es-vlc-wg-socks5-002.relays.mullvad.net:1080?title=es-vlc-wg-socks5-002&cc=ES&city=Valencia&color=2d6fd2&proxyDNS=true
 socks5://se-got-wg-socks5-001.relays.mullvad.net:1080?title=se-got-wg-socks5-001&cc=SE&city=Gothenburg&color=59d22d&proxyDNS=true
 socks5://se-got-wg-socks5-002.relays.mullvad.net:1080?title=se-got-wg-socks5-002&cc=SE&city=Gothenburg&color=59d22d&proxyDNS=true
 socks5://se-got-wg-socks5-003.relays.mullvad.net:1080?title=se-got-wg-socks5-003&cc=SE&city=Gothenburg&color=59d22d&proxyDNS=true
