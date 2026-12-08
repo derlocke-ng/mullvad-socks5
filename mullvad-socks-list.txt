@@ -1,4 +1,4 @@
-Mullvad SOCKS5 proxies: 502 (active relays, resolved names)
+Mullvad SOCKS5 proxies: 501 (active relays, resolved names)
 Reachable only through a Mullvad VPN connection.
 
 flag  country         city                socks5        port  hostname                                 relay          ipv4_in          ipv6_in                    speed  owned  provider
@@ -101,7 +101,6 @@ flag  country         city                socks5        port  hostname          
 🇫🇷    France          Bordeaux            10.124.1.63   1080  fr-bod-wg-socks5-001.relays.mullvad.net  fr-bod-wg-001  134.49.82.3      2a07:bdc6::1:f001          10     no     Eisenia
 🇫🇷    France          Bordeaux            10.124.1.64   1080  fr-bod-wg-socks5-002.relays.mullvad.net  fr-bod-wg-002  134.49.82.126    2a07:bdc6::2:f001          10     no     Eisenia
 🇫🇷    France          Marseille           10.124.0.45   1080  fr-mrs-wg-socks5-001.relays.mullvad.net  fr-mrs-wg-001  138.199.15.162   2a02:6ea0:dc05::a15f       10     no     DataPacket
-🇫🇷    France          Marseille           10.124.1.183  1080  fr-mrs-wg-socks5-002.relays.mullvad.net  fr-mrs-wg-002  138.199.15.146   2a02:6ea0:dc06::a16f       10     no     DataPacket
 🇫🇷    France          Paris               10.124.0.116  1080  fr-par-wg-socks5-001.relays.mullvad.net  fr-par-wg-001  193.32.126.66    2a03:1b20:9:f011::a01f     20     yes    31173
 🇫🇷    France          Paris               10.124.0.117  1080  fr-par-wg-socks5-002.relays.mullvad.net  fr-par-wg-002  193.32.126.67    2a03:1b20:9:f011::f101     20     yes    31173
 🇫🇷    France          Paris               10.124.0.118  1080  fr-par-wg-socks5-003.relays.mullvad.net  fr-par-wg-003  193.32.126.68    2a03:1b20:9:f011::f201     20     yes    31173

@@ -1782,24 +1782,6 @@
     "flag": "🇫🇷"
   },
   {
-    "relay": "fr-mrs-wg-002",
-    "socks_name": "fr-mrs-wg-socks5-002.relays.mullvad.net",
-    "socks_port": 1080,
-    "country_code": "FR",
-    "country_name": "France",
-    "city_code": "mrs",
-    "city_name": "Marseille",
-    "ipv4_addr_in": "138.199.15.146",
-    "ipv6_addr_in": "2a02:6ea0:dc06::a16f",
-    "provider": "DataPacket",
-    "owned": false,
-    "speed": 10,
-    "socks_ip": "10.124.1.183",
-    "alias": "fr-mrs-002.mullvad.home",
-    "reachable": null,
-    "flag": "🇫🇷"
-  },
-  {
     "relay": "fr-par-wg-001",
     "socks_name": "fr-par-wg-socks5-001.relays.mullvad.net",
     "socks_port": 1080,
