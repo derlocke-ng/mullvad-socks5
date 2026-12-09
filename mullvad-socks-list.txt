@@ -1,4 +1,4 @@
-Mullvad SOCKS5 proxies: 506 (active relays, resolved names)
+Mullvad SOCKS5 proxies: 508 (active relays, resolved names)
 Reachable only through a Mullvad VPN connection.
 
 flag  country         city                socks5        port  hostname                                 relay          ipv4_in          ipv6_in                    speed  owned  provider
@@ -228,6 +228,8 @@ flag  country         city                socks5        port  hostname          
 🇸🇬    Singapore       Singapore           10.124.1.54   1080  sg-sin-wg-socks5-103.relays.mullvad.net  sg-sin-wg-103  135.136.98.130   2a0d:5600:d:43::f001       20     no     M247
 🇸🇰    Slovakia        Bratislava          10.124.2.3    1080  sk-bts-wg-socks5-001.relays.mullvad.net  sk-bts-wg-001  138.199.34.129   2a02:6ea0:2901:1::f001     10     no     DataPacket
 🇸🇰    Slovakia        Bratislava          10.124.2.4    1080  sk-bts-wg-socks5-002.relays.mullvad.net  sk-bts-wg-002  138.199.34.143   2a02:6ea0:2901::a02f       10     no     DataPacket
+🇸🇮    Slovenia        Ljubljana           10.124.0.248  1080  si-lju-wg-socks5-001.relays.mullvad.net  si-lju-wg-001  134.49.89.3      2a12:601::1:f001           10     no     Eisenia
+🇸🇮    Slovenia        Ljubljana           10.124.0.249  1080  si-lju-wg-socks5-002.relays.mullvad.net  si-lju-wg-002  134.49.89.126    2a12:601::2:f001           10     no     Eisenia
 🇿🇦    South Africa    Johannesburg        10.124.2.59   1080  za-jnb-wg-socks5-001.relays.mullvad.net  za-jnb-wg-001  154.47.30.130    2a02:6ea0:f206::f001       10     no     DataPacket
 🇿🇦    South Africa    Johannesburg        10.124.2.60   1080  za-jnb-wg-socks5-002.relays.mullvad.net  za-jnb-wg-002  154.47.30.143    2a02:6ea0:f207::f001       10     no     DataPacket
 🇪🇸    Spain           Barcelona           10.124.0.33   1080  es-bcn-wg-socks5-101.relays.mullvad.net  es-bcn-wg-101  146.70.22.130    2001:ac8:35:1::f001        20     no     M247
