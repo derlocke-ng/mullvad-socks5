@@ -288,6 +288,7 @@ socks5://10.124.1.4:1080?title=th-bkk-wg-socks5-001&cc=TH&city=Bangkok&color=2dd
 socks5://10.124.1.5:1080?title=th-bkk-wg-socks5-002&cc=TH&city=Bangkok&color=2dd24c&proxyDNS=true
 socks5://10.124.1.71:1080?title=tr-ist-wg-socks5-001&cc=TR&city=Istanbul&color=c0d22d&proxyDNS=true
 socks5://10.124.1.72:1080?title=tr-ist-wg-socks5-002&cc=TR&city=Istanbul&color=c0d22d&proxyDNS=true
+socks5://10.124.0.247:1080?title=gb-glw-wg-socks5-002&cc=GB&city=Glasgow&color=d22d4c&proxyDNS=true
 socks5://10.124.0.59:1080?title=gb-lon-wg-socks5-001&cc=GB&city=London&color=d22d4c&proxyDNS=true
 socks5://10.124.0.60:1080?title=gb-lon-wg-socks5-002&cc=GB&city=London&color=d22d4c&proxyDNS=true
 socks5://10.124.1.16:1080?title=gb-lon-wg-socks5-003&cc=GB&city=London&color=d22d4c&proxyDNS=true

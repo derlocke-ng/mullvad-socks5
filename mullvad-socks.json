@@ -5220,6 +5220,24 @@
     "flag": "🇹🇷"
   },
   {
+    "relay": "gb-glw-wg-002",
+    "socks_name": "gb-glw-wg-socks5-002.relays.mullvad.net",
+    "socks_port": 1080,
+    "country_code": "GB",
+    "country_name": "UK",
+    "city_code": "glw",
+    "city_name": "Glasgow",
+    "ipv4_addr_in": "134.49.92.126",
+    "ipv6_addr_in": "2a12:602::2:f001",
+    "provider": "Eisenia",
+    "owned": false,
+    "speed": 10,
+    "socks_ip": "10.124.0.247",
+    "alias": "gb-glw-002.mullvad.home",
+    "reachable": null,
+    "flag": "🇬🇧"
+  },
+  {
     "relay": "gb-lon-wg-001",
     "socks_name": "gb-lon-wg-socks5-001.relays.mullvad.net",
     "socks_port": 1080,

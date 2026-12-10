@@ -288,6 +288,7 @@ socks5://th-bkk-wg-socks5-001.relays.mullvad.net:1080?title=th-bkk-wg-socks5-001
 socks5://th-bkk-wg-socks5-002.relays.mullvad.net:1080?title=th-bkk-wg-socks5-002&cc=TH&city=Bangkok&color=2dd24c&proxyDNS=true
 socks5://tr-ist-wg-socks5-001.relays.mullvad.net:1080?title=tr-ist-wg-socks5-001&cc=TR&city=Istanbul&color=c0d22d&proxyDNS=true
 socks5://tr-ist-wg-socks5-002.relays.mullvad.net:1080?title=tr-ist-wg-socks5-002&cc=TR&city=Istanbul&color=c0d22d&proxyDNS=true
+socks5://gb-glw-wg-socks5-002.relays.mullvad.net:1080?title=gb-glw-wg-socks5-002&cc=GB&city=Glasgow&color=d22d4c&proxyDNS=true
 socks5://gb-lon-wg-socks5-001.relays.mullvad.net:1080?title=gb-lon-wg-socks5-001&cc=GB&city=London&color=d22d4c&proxyDNS=true
 socks5://gb-lon-wg-socks5-002.relays.mullvad.net:1080?title=gb-lon-wg-socks5-002&cc=GB&city=London&color=d22d4c&proxyDNS=true
 socks5://gb-lon-wg-socks5-003.relays.mullvad.net:1080?title=gb-lon-wg-socks5-003&cc=GB&city=London&color=d22d4c&proxyDNS=true
