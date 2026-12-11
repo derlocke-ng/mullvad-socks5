@@ -7,7 +7,7 @@
 
 ## Key Components
 - `mullvad_socks_list.py`: the generator. Python 3.9+, standard library only. Reads `https://api.mullvad.net/www/relays/wireguard/` (or `--relays FILE`), keeps active relays with a `socks_name`, resolves the names, optionally checks a SOCKS5 greeting (`--check`), writes every output into `--out`.
-- `.github/workflows/mullvad-proxy-scan.yml`: schedule, keepalive (enables itself through the API), tests, optional WireGuard tunnel for `--check`, publish to `list` through a separate git worktree, release upload.
+- `.github/workflows/mullvad-proxy-scan.yml`: schedule, keepalive (enables itself through the API), tests, build (no VPN, no secrets), publish to `list` through a separate git worktree, release upload.
 - `contrib/pihole-mullvad-socks.sh`: keeps a Pi-hole's records current (dnsmasq `hostsdir`, reloaded by inotify).
 - `tests/`: `python3 -m unittest discover -s tests`; offline, DNS and the SOCKS5 check are mocked; `tests/relays.json` is a sample of the API.
 
@@ -20,5 +20,5 @@
 ## Conventions
 - Country codes, names and cities come from the API, never from a hardcoded table; colours are derived from the country code.
 - Outputs are deterministic except `README.md` (build time): the workflow commits only when something else changed.
-- Guards: fewer than half the names resolving fails the run; fewer than half the proxies answering `--check` means the tunnel is broken and the lists are published unchecked.
+- Guards: fewer than half the names resolving fails the run; with `--check` (local runs on a Mullvad connection only), fewer than half the proxies answering means the tunnel is broken and the lists are written unchecked.
 - Adding an output: write it in `main()`'s `files`, list it in `readme()` and `README.md`, add a test.
