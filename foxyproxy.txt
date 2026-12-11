@@ -211,6 +211,8 @@ socks5://10.124.2.45:1080?title=pl-waw-wg-socks5-201&cc=PL&city=Warsaw&color=d0d
 socks5://10.124.2.46:1080?title=pl-waw-wg-socks5-202&cc=PL&city=Warsaw&color=d0d22d&proxyDNS=true
 socks5://10.124.0.198:1080?title=pt-lis-wg-socks5-201&cc=PT&city=Lisbon&color=99d22d&proxyDNS=true
 socks5://10.124.0.199:1080?title=pt-lis-wg-socks5-202&cc=PT&city=Lisbon&color=99d22d&proxyDNS=true
+socks5://10.124.1.75:1080?title=pt-lis-wg-socks5-301&cc=PT&city=Lisbon&color=99d22d&proxyDNS=true
+socks5://10.124.1.76:1080?title=pt-lis-wg-socks5-302&cc=PT&city=Lisbon&color=99d22d&proxyDNS=true
 socks5://10.124.1.25:1080?title=ro-buh-wg-socks5-011&cc=RO&city=Bucharest&color=c8d22d&proxyDNS=true
 socks5://10.124.1.27:1080?title=ro-buh-wg-socks5-012&cc=RO&city=Bucharest&color=c8d22d&proxyDNS=true
 socks5://10.124.2.9:1080?title=ro-buh-wg-socks5-013&cc=RO&city=Bucharest&color=c8d22d&proxyDNS=true
@@ -228,6 +230,7 @@ socks5://10.124.0.248:1080?title=si-lju-wg-socks5-001&cc=SI&city=Ljubljana&color
 socks5://10.124.0.249:1080?title=si-lju-wg-socks5-002&cc=SI&city=Ljubljana&color=c12dd2&proxyDNS=true
 socks5://10.124.2.59:1080?title=za-jnb-wg-socks5-001&cc=ZA&city=Johannesburg&color=63d22d&proxyDNS=true
 socks5://10.124.2.60:1080?title=za-jnb-wg-socks5-002&cc=ZA&city=Johannesburg&color=63d22d&proxyDNS=true
+socks5://10.124.0.252:1080?title=es-bcn-wg-socks5-001&cc=ES&city=Barcelona&color=2d6fd2&proxyDNS=true
 socks5://10.124.0.33:1080?title=es-bcn-wg-socks5-101&cc=ES&city=Barcelona&color=2d6fd2&proxyDNS=true
 socks5://10.124.0.73:1080?title=es-bcn-wg-socks5-102&cc=ES&city=Barcelona&color=2d6fd2&proxyDNS=true
 socks5://10.124.0.123:1080?title=es-bcn-wg-socks5-103&cc=ES&city=Barcelona&color=2d6fd2&proxyDNS=true
@@ -288,6 +291,7 @@ socks5://10.124.1.4:1080?title=th-bkk-wg-socks5-001&cc=TH&city=Bangkok&color=2dd
 socks5://10.124.1.5:1080?title=th-bkk-wg-socks5-002&cc=TH&city=Bangkok&color=2dd24c&proxyDNS=true
 socks5://10.124.1.71:1080?title=tr-ist-wg-socks5-001&cc=TR&city=Istanbul&color=c0d22d&proxyDNS=true
 socks5://10.124.1.72:1080?title=tr-ist-wg-socks5-002&cc=TR&city=Istanbul&color=c0d22d&proxyDNS=true
+socks5://10.124.0.246:1080?title=gb-glw-wg-socks5-001&cc=GB&city=Glasgow&color=d22d4c&proxyDNS=true
 socks5://10.124.0.247:1080?title=gb-glw-wg-socks5-002&cc=GB&city=Glasgow&color=d22d4c&proxyDNS=true
 socks5://10.124.0.59:1080?title=gb-lon-wg-socks5-001&cc=GB&city=London&color=d22d4c&proxyDNS=true
 socks5://10.124.0.60:1080?title=gb-lon-wg-socks5-002&cc=GB&city=London&color=d22d4c&proxyDNS=true

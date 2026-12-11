@@ -1,4 +1,4 @@
-Mullvad SOCKS5 proxies: 509 (active relays, resolved names)
+Mullvad SOCKS5 proxies: 513 (active relays, resolved names)
 Reachable only through a Mullvad VPN connection.
 
 flag  country         city                socks5        port  hostname                                 relay          ipv4_in          ipv6_in                    speed  owned  provider
@@ -215,6 +215,8 @@ flag  country         city                socks5        port  hostname          
 🇵🇱    Poland          Warsaw              10.124.2.46   1080  pl-waw-wg-socks5-202.relays.mullvad.net  pl-waw-wg-202  146.70.144.34    2a0d:5600:13:c47::a02f     10     no     M247
 🇵🇹    Portugal        Lisbon              10.124.0.198  1080  pt-lis-wg-socks5-201.relays.mullvad.net  pt-lis-wg-201  149.88.20.206    2a02:6ea0:fb01:1::f001     10     no     DataPacket
 🇵🇹    Portugal        Lisbon              10.124.0.199  1080  pt-lis-wg-socks5-202.relays.mullvad.net  pt-lis-wg-202  149.88.20.193    2a02:6ea0:fb01:2::f002     10     no     DataPacket
+🇵🇹    Portugal        Lisbon              10.124.1.75   1080  pt-lis-wg-socks5-301.relays.mullvad.net  pt-lis-wg-301  136.176.236.3    2a09:9b83::1:f001          10     no     Eisenia
+🇵🇹    Portugal        Lisbon              10.124.1.76   1080  pt-lis-wg-socks5-302.relays.mullvad.net  pt-lis-wg-302  136.176.236.126  2a09:9b83::2:f001          10     no     Eisenia
 🇷🇴    Romania         Bucharest           10.124.1.25   1080  ro-buh-wg-socks5-011.relays.mullvad.net  ro-buh-wg-011  37.120.246.130   2a04:9dc0:0:136::f001      20     no     M247
 🇷🇴    Romania         Bucharest           10.124.1.27   1080  ro-buh-wg-socks5-012.relays.mullvad.net  ro-buh-wg-012  135.136.63.2     2a04:9dc0:0:135::f001      20     no     M247
 🇷🇴    Romania         Bucharest           10.124.2.9    1080  ro-buh-wg-socks5-013.relays.mullvad.net  ro-buh-wg-013  135.136.63.130   2a04:9dc0:0:134::f001      20     no     M247
@@ -232,6 +234,7 @@ flag  country         city                socks5        port  hostname          
 🇸🇮    Slovenia        Ljubljana           10.124.0.249  1080  si-lju-wg-socks5-002.relays.mullvad.net  si-lju-wg-002  134.49.89.126    2a12:601::2:f001           10     no     Eisenia
 🇿🇦    South Africa    Johannesburg        10.124.2.59   1080  za-jnb-wg-socks5-001.relays.mullvad.net  za-jnb-wg-001  154.47.30.130    2a02:6ea0:f206::f001       10     no     DataPacket
 🇿🇦    South Africa    Johannesburg        10.124.2.60   1080  za-jnb-wg-socks5-002.relays.mullvad.net  za-jnb-wg-002  154.47.30.143    2a02:6ea0:f207::f001       10     no     DataPacket
+🇪🇸    Spain           Barcelona           10.124.0.252  1080  es-bcn-wg-socks5-001.relays.mullvad.net  es-bcn-wg-001  136.176.237.3    2a09:9b84::1:f001          10     no     Eisenia
 🇪🇸    Spain           Barcelona           10.124.0.33   1080  es-bcn-wg-socks5-101.relays.mullvad.net  es-bcn-wg-101  146.70.22.130    2001:ac8:35:1::f001        20     no     M247
 🇪🇸    Spain           Barcelona           10.124.0.73   1080  es-bcn-wg-socks5-102.relays.mullvad.net  es-bcn-wg-102  135.136.126.2    2001:ac8:17:20::f001       20     no     M247
 🇪🇸    Spain           Barcelona           10.124.0.123  1080  es-bcn-wg-socks5-103.relays.mullvad.net  es-bcn-wg-103  135.136.126.130  2001:ac8:17:30::f001       20     no     M247
@@ -292,6 +295,7 @@ flag  country         city                socks5        port  hostname          
 🇹🇭    Thailand        Bangkok             10.124.1.5    1080  th-bkk-wg-socks5-002.relays.mullvad.net  th-bkk-wg-002  156.59.50.226    2602:ffe4:c09:109::f101    10     no     Zenlayer
 🇹🇷    Turkey          Istanbul            10.124.1.71   1080  tr-ist-wg-socks5-001.relays.mullvad.net  tr-ist-wg-001  149.102.229.129  2a02:6ea0:e813::f001       10     no     DataPacket
 🇹🇷    Turkey          Istanbul            10.124.1.72   1080  tr-ist-wg-socks5-002.relays.mullvad.net  tr-ist-wg-002  149.102.229.158  2a02:6ea0:e813:1::f001     10     no     DataPacket
+🇬🇧    UK              Glasgow             10.124.0.246  1080  gb-glw-wg-socks5-001.relays.mullvad.net  gb-glw-wg-001  134.49.92.3      2a12:602::1:f001           10     no     Eisenia
 🇬🇧    UK              Glasgow             10.124.0.247  1080  gb-glw-wg-socks5-002.relays.mullvad.net  gb-glw-wg-002  134.49.92.126    2a12:602::2:f001           10     no     Eisenia
 🇬🇧    UK              London              10.124.0.59   1080  gb-lon-wg-socks5-001.relays.mullvad.net  gb-lon-wg-001  141.98.252.67    2a03:1b20:7:f011::a01f     20     yes    31173
 🇬🇧    UK              London              10.124.0.60   1080  gb-lon-wg-socks5-002.relays.mullvad.net  gb-lon-wg-002  141.98.252.68    2a03:1b20:7:f011::a02f     20     yes    31173
