@@ -163,7 +163,7 @@ flag  country         city                socks5        port  hostname          
 🇯🇵    Japan           Osaka               10.124.0.56   1080  jp-osa-wg-socks5-101.relays.mullvad.net  jp-osa-wg-101  194.127.166.2    2a07:d883:600:1::f001      100    yes    xtom
 🇯🇵    Japan           Osaka               10.124.0.136  1080  jp-osa-wg-socks5-102.relays.mullvad.net  jp-osa-wg-102  194.127.166.81   2a07:d883:600:2::f001      100    yes    xtom
 🇯🇵    Japan           Osaka               10.124.0.237  1080  jp-osa-wg-socks5-103.relays.mullvad.net  jp-osa-wg-103  194.127.166.161  2a07:d883:600:3::f001      100    yes    xtom
-🇯🇵    Japan           Tokyo               10.124.1.218  1080  jp-tyo-wg-socks5-001.relays.mullvad.net  jp-tyo-wg-001  138.199.21.239   2a02:6ea0:d31c::a15f       10     no     DataPacket
+🇯🇵    Japan           Tokyo               10.124.1.217  1080  jp-tyo-wg-socks5-002.relays.mullvad.net  jp-tyo-wg-002  138.199.21.226   2a02:6ea0:d31b::a14f       10     no     DataPacket
 🇯🇵    Japan           Tokyo               10.124.0.201  1080  jp-tyo-wg-socks5-101.relays.mullvad.net  jp-tyo-wg-101  185.254.75.2     2403:fbc0:7000::1:f001     100    yes    xtom
 🇯🇵    Japan           Tokyo               10.124.0.229  1080  jp-tyo-wg-socks5-102.relays.mullvad.net  jp-tyo-wg-102  194.36.25.2      2403:fbc0:7000::2:f001     100    yes    xtom
 🇯🇵    Japan           Tokyo               10.124.1.118  1080  jp-tyo-wg-socks5-201.relays.mullvad.net  jp-tyo-wg-201  146.70.201.2     2001:ac8:40:13::f001       20     no     M247

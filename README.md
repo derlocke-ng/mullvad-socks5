@@ -1,6 +1,6 @@
 # Mullvad SOCKS5 proxy lists
 
-Built 2026-12-11 12:36 UTC by [derlocke-ng/mullvad-socks5](https://github.com/derlocke-ng/mullvad-socks5) — **513 proxies** in 49 countries, taken from Mullvad's active relays (reachability not checked).
+Built 2026-12-14 06:54 UTC by [derlocke-ng/mullvad-socks5](https://github.com/derlocke-ng/mullvad-socks5) — **513 proxies** in 49 countries, taken from Mullvad's active relays (reachability not checked).
 
 The proxies are reachable only through a Mullvad VPN connection.
 

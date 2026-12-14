@@ -2900,9 +2900,9 @@
     },
     {
       "active": true,
-      "title": "jp-tyo-wg-socks5-001",
+      "title": "jp-tyo-wg-socks5-002",
       "type": "socks5",
-      "hostname": "jp-tyo-wg-socks5-001.relays.mullvad.net",
+      "hostname": "jp-tyo-wg-socks5-002.relays.mullvad.net",
       "port": "1080",
       "username": "",
       "password": "",
