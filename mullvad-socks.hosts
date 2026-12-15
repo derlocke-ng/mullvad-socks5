@@ -30,6 +30,10 @@
 10.124.0.215 au-syd-wg-socks5-102.relays.mullvad.net
 10.124.0.141 au-syd-wg-socks5-103.relays.mullvad.net
 10.124.0.211 au-syd-wg-socks5-104.relays.mullvad.net
+10.124.2.70 au-syd-wg-socks5-301.relays.mullvad.net
+10.124.2.71 au-syd-wg-socks5-302.relays.mullvad.net
+10.124.2.72 au-syd-wg-socks5-303.relays.mullvad.net
+10.124.2.73 au-syd-wg-socks5-304.relays.mullvad.net
 10.124.2.42 be-bru-wg-socks5-101.relays.mullvad.net
 10.124.2.43 be-bru-wg-socks5-102.relays.mullvad.net
 10.124.2.44 be-bru-wg-socks5-103.relays.mullvad.net
@@ -234,6 +238,8 @@
 10.124.0.244 nl-ams-wg-socks5-301.relays.mullvad.net
 10.124.0.245 nl-ams-wg-socks5-302.relays.mullvad.net
 10.124.1.121 nl-ams-wg-socks5-303.relays.mullvad.net
+10.124.0.236 nl-ams-wg-socks5-401.relays.mullvad.net
+10.124.1.48 nl-ams-wg-socks5-402.relays.mullvad.net
 10.124.0.6 no-osl-wg-socks5-001.relays.mullvad.net
 10.124.0.108 no-osl-wg-socks5-002.relays.mullvad.net
 10.124.0.109 no-osl-wg-socks5-003.relays.mullvad.net
@@ -373,6 +379,8 @@
 10.124.1.36 us-den-wg-socks5-206.relays.mullvad.net
 10.124.1.37 us-den-wg-socks5-207.relays.mullvad.net
 10.124.1.38 us-den-wg-socks5-208.relays.mullvad.net
+10.124.0.16 us-det-wg-socks5-001.relays.mullvad.net
+10.124.0.23 us-det-wg-socks5-002.relays.mullvad.net
 10.124.1.205 us-hou-wg-socks5-001.relays.mullvad.net
 10.124.1.193 us-hou-wg-socks5-002.relays.mullvad.net
 10.124.1.194 us-hou-wg-socks5-003.relays.mullvad.net
@@ -487,6 +495,8 @@
 10.124.1.105 us-sea-wg-socks5-406.relays.mullvad.net
 10.124.1.106 us-sea-wg-socks5-407.relays.mullvad.net
 10.124.1.107 us-sea-wg-socks5-408.relays.mullvad.net
+10.124.1.14 us-sfo-wg-socks5-001.relays.mullvad.net
+10.124.1.15 us-sfo-wg-socks5-002.relays.mullvad.net
 10.124.0.107 us-sjc-wg-socks5-001.relays.mullvad.net
 10.124.0.160 us-sjc-wg-socks5-002.relays.mullvad.net
 10.124.0.161 us-sjc-wg-socks5-003.relays.mullvad.net
@@ -543,6 +553,10 @@
 10.124.0.215 au-syd-102.mullvad.home
 10.124.0.141 au-syd-103.mullvad.home
 10.124.0.211 au-syd-104.mullvad.home
+10.124.2.70 au-syd-301.mullvad.home
+10.124.2.71 au-syd-302.mullvad.home
+10.124.2.72 au-syd-303.mullvad.home
+10.124.2.73 au-syd-304.mullvad.home
 10.124.2.42 be-bru-101.mullvad.home
 10.124.2.43 be-bru-102.mullvad.home
 10.124.2.44 be-bru-103.mullvad.home
@@ -747,6 +761,8 @@
 10.124.0.244 nl-ams-301.mullvad.home
 10.124.0.245 nl-ams-302.mullvad.home
 10.124.1.121 nl-ams-303.mullvad.home
+10.124.0.236 nl-ams-401.mullvad.home
+10.124.1.48 nl-ams-402.mullvad.home
 10.124.0.6 no-osl-001.mullvad.home
 10.124.0.108 no-osl-002.mullvad.home
 10.124.0.109 no-osl-003.mullvad.home
@@ -886,6 +902,8 @@
 10.124.1.36 us-den-206.mullvad.home
 10.124.1.37 us-den-207.mullvad.home
 10.124.1.38 us-den-208.mullvad.home
+10.124.0.16 us-det-001.mullvad.home
+10.124.0.23 us-det-002.mullvad.home
 10.124.1.205 us-hou-001.mullvad.home
 10.124.1.193 us-hou-002.mullvad.home
 10.124.1.194 us-hou-003.mullvad.home
@@ -1000,6 +1018,8 @@
 10.124.1.105 us-sea-406.mullvad.home
 10.124.1.106 us-sea-407.mullvad.home
 10.124.1.107 us-sea-408.mullvad.home
+10.124.1.14 us-sfo-001.mullvad.home
+10.124.1.15 us-sfo-002.mullvad.home
 10.124.0.107 us-sjc-001.mullvad.home
 10.124.0.160 us-sjc-002.mullvad.home
 10.124.0.161 us-sjc-003.mullvad.home

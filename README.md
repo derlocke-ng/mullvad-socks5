@@ -1,6 +1,6 @@
 # Mullvad SOCKS5 proxy lists
 
-Built 2026-12-15 12:37 UTC by [derlocke-ng/mullvad-socks5](https://github.com/derlocke-ng/mullvad-socks5) — **513 proxies** in 49 countries, taken from Mullvad's active relays (reachability not checked).
+Built 2026-12-15 18:34 UTC by [derlocke-ng/mullvad-socks5](https://github.com/derlocke-ng/mullvad-socks5) — **523 proxies** in 49 countries, taken from Mullvad's active relays (reachability not checked).
 
 The proxies are reachable only through a Mullvad VPN connection.
 
@@ -12,7 +12,7 @@ The proxies are reachable only through a Mullvad VPN connection.
 | [foxyproxy.txt](https://raw.githubusercontent.com/derlocke-ng/mullvad-socks5/list/foxyproxy.txt) | FoxyProxy: *Import Proxy List* (adds to your proxies) |
 | [foxyproxy-hostnames.json](https://raw.githubusercontent.com/derlocke-ng/mullvad-socks5/list/foxyproxy-hostnames.json) | as foxyproxy.json, with DNS names instead of addresses |
 | [foxyproxy-hostnames.txt](https://raw.githubusercontent.com/derlocke-ng/mullvad-socks5/list/foxyproxy-hostnames.txt) | as foxyproxy.txt, with DNS names instead of addresses |
-| [mullvad-socks.hosts](https://raw.githubusercontent.com/derlocke-ng/mullvad-socks5/list/mullvad-socks.hosts) | 1026 DNS records, hosts format: Pi-hole, dnsmasq, /etc/hosts |
+| [mullvad-socks.hosts](https://raw.githubusercontent.com/derlocke-ng/mullvad-socks5/list/mullvad-socks.hosts) | 1046 DNS records, hosts format: Pi-hole, dnsmasq, /etc/hosts |
 | [kiwi-extra-records.yaml](https://raw.githubusercontent.com/derlocke-ng/mullvad-socks5/list/kiwi-extra-records.yaml) | the same records as kiwi-server `dns.extra_records` |
 | [mullvad_proxies_proxy.txt](https://raw.githubusercontent.com/derlocke-ng/mullvad-socks5/list/mullvad_proxies_proxy.txt) | = foxyproxy.txt, the old file name |
 
@@ -20,7 +20,7 @@ The proxies are reachable only through a Mullvad VPN connection.
 |---|---|---:|
 | 🇦🇱 | Albania | 4 |
 | 🇦🇷 | Argentina | 2 |
-| 🇦🇺 | Australia | 18 |
+| 🇦🇺 | Australia | 22 |
 | 🇦🇹 | Austria | 5 |
 | 🇧🇪 | Belgium | 3 |
 | 🇧🇷 | Brazil | 4 |
@@ -45,7 +45,7 @@ The proxies are reachable only through a Mullvad VPN connection.
 | 🇯🇵 | Japan | 9 |
 | 🇲🇾 | Malaysia | 2 |
 | 🇲🇽 | Mexico | 4 |
-| 🇳🇱 | Netherlands | 11 |
+| 🇳🇱 | Netherlands | 13 |
 | 🇳🇿 | New Zealand | 3 |
 | 🇳🇬 | Nigeria | 2 |
 | 🇳🇴 | Norway | 10 |
@@ -66,4 +66,4 @@ The proxies are reachable only through a Mullvad VPN connection.
 | 🇹🇷 | Turkey | 2 |
 | 🇬🇧 | UK | 21 |
 | 🇺🇦 | Ukraine | 2 |
-| 🇺🇸 | USA | 197 |
+| 🇺🇸 | USA | 201 |

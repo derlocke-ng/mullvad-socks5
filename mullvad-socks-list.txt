@@ -1,4 +1,4 @@
-Mullvad SOCKS5 proxies: 513 (active relays, resolved names)
+Mullvad SOCKS5 proxies: 523 (active relays, resolved names)
 Reachable only through a Mullvad VPN connection.
 
 flag  country         city                socks5        port  hostname                                 relay          ipv4_in          ipv6_in                    speed  owned  provider
@@ -26,6 +26,10 @@ flag  country         city                socks5        port  hostname          
 🇦🇺    Australia       Sydney              10.124.0.215  1080  au-syd-wg-socks5-102.relays.mullvad.net  au-syd-wg-102  103.136.147.65   2a11:3:500::f101           10     no     xtom
 🇦🇺    Australia       Sydney              10.124.0.141  1080  au-syd-wg-socks5-103.relays.mullvad.net  au-syd-wg-103  103.136.147.129  2a11:3:500::f201           10     no     xtom
 🇦🇺    Australia       Sydney              10.124.0.211  1080  au-syd-wg-socks5-104.relays.mullvad.net  au-syd-wg-104  103.136.147.197  2a11:3:500::f301           10     no     xtom
+🇦🇺    Australia       Sydney              10.124.2.70   1080  au-syd-wg-socks5-301.relays.mullvad.net  au-syd-wg-301  136.176.238.3    2a09:9b85::1:f001          10     no     Eisenia
+🇦🇺    Australia       Sydney              10.124.2.71   1080  au-syd-wg-socks5-302.relays.mullvad.net  au-syd-wg-302  136.176.238.61   2a09:9b85::2:f001          10     no     Eisenia
+🇦🇺    Australia       Sydney              10.124.2.72   1080  au-syd-wg-socks5-303.relays.mullvad.net  au-syd-wg-303  136.176.238.119  2a09:9b85::3:f001          10     no     Eisenia
+🇦🇺    Australia       Sydney              10.124.2.73   1080  au-syd-wg-socks5-304.relays.mullvad.net  au-syd-wg-304  136.176.238.177  2a09:9b85::4:f001          10     no     Eisenia
 🇦🇹    Austria         Vienna              10.124.0.182  1080  at-vie-wg-socks5-001.relays.mullvad.net  at-vie-wg-001  146.70.116.130   2001:ac8:29:b3::f001       20     no     M247
 🇦🇹    Austria         Vienna              10.124.1.9    1080  at-vie-wg-socks5-002.relays.mullvad.net  at-vie-wg-002  135.136.51.2     2001:ac8:29:b4::f001       20     no     M247
 🇦🇹    Austria         Vienna              10.124.1.10   1080  at-vie-wg-socks5-003.relays.mullvad.net  at-vie-wg-003  135.136.51.130   2001:ac8:29:b5::f001       20     no     M247
@@ -186,6 +190,8 @@ flag  country         city                socks5        port  hostname          
 🇳🇱    Netherlands     Amsterdam           10.124.0.244  1080  nl-ams-wg-socks5-301.relays.mullvad.net  nl-ams-wg-301  185.184.222.3    2a07:d883:700:1::f001      100    yes    xtom
 🇳🇱    Netherlands     Amsterdam           10.124.0.245  1080  nl-ams-wg-socks5-302.relays.mullvad.net  nl-ams-wg-302  185.184.222.166  2a07:d883:700:2::f001      100    yes    xtom
 🇳🇱    Netherlands     Amsterdam           10.124.1.121  1080  nl-ams-wg-socks5-303.relays.mullvad.net  nl-ams-wg-303  185.184.222.209  2a07:d883:700:3::f001      100    yes    xtom
+🇳🇱    Netherlands     Amsterdam           10.124.0.236  1080  nl-ams-wg-socks5-401.relays.mullvad.net  nl-ams-wg-401  136.176.239.3    2a09:9b86::1:f001          100    no     Eisenia
+🇳🇱    Netherlands     Amsterdam           10.124.1.48   1080  nl-ams-wg-socks5-402.relays.mullvad.net  nl-ams-wg-402  136.176.239.126  2a09:9b86::2:f001          100    no     Eisenia
 🇳🇿    New Zealand     Auckland            10.124.0.218  1080  nz-akl-wg-socks5-301.relays.mullvad.net  nz-akl-wg-301  103.75.11.50     2404:f780:5:deb::f001      10     no     hostuniversal
 🇳🇿    New Zealand     Auckland            10.124.0.219  1080  nz-akl-wg-socks5-302.relays.mullvad.net  nz-akl-wg-302  103.75.11.66     2404:f780:5:dec::c02f      10     no     hostuniversal
 🇳🇿    New Zealand     Auckland            10.124.0.5    1080  nz-akl-wg-socks5-303.relays.mullvad.net  nz-akl-wg-303  103.75.11.98     2404:f780:5:def::f201      10     no     hostuniversal
@@ -387,6 +393,8 @@ flag  country         city                socks5        port  hostname          
 🇺🇸    USA             Denver, CO          10.124.1.36   1080  us-den-wg-socks5-206.relays.mullvad.net  us-den-wg-206  23.234.70.127    2607:9000:2000:46::f001    10     no     Tzulo
 🇺🇸    USA             Denver, CO          10.124.1.37   1080  us-den-wg-socks5-207.relays.mullvad.net  us-den-wg-207  23.234.71.2      2607:9000:2000:47::f001    10     no     Tzulo
 🇺🇸    USA             Denver, CO          10.124.1.38   1080  us-den-wg-socks5-208.relays.mullvad.net  us-den-wg-208  23.234.71.127    2607:9000:2000:48::f001    10     no     Tzulo
+🇺🇸    USA             Detroit, MI         10.124.0.16   1080  us-det-wg-socks5-001.relays.mullvad.net  us-det-wg-001  147.90.111.3     2a12:605::1:f001           10     no     Eisenia
+🇺🇸    USA             Detroit, MI         10.124.0.23   1080  us-det-wg-socks5-002.relays.mullvad.net  us-det-wg-002  147.90.111.126   2a12:605::2:f001           10     no     Eisenia
 🇺🇸    USA             Houston, TX         10.124.1.205  1080  us-hou-wg-socks5-001.relays.mullvad.net  us-hou-wg-001  37.19.221.130    2a02:6ea0:e001::f001       10     no     DataPacket
 🇺🇸    USA             Houston, TX         10.124.1.193  1080  us-hou-wg-socks5-002.relays.mullvad.net  us-hou-wg-002  37.19.221.143    2a02:6ea0:e001:1::f001     10     no     DataPacket
 🇺🇸    USA             Houston, TX         10.124.1.194  1080  us-hou-wg-socks5-003.relays.mullvad.net  us-hou-wg-003  37.19.221.156    2a02:6ea0:e001:2::b55f     10     no     DataPacket
@@ -489,6 +497,8 @@ flag  country         city                socks5        port  hostname          
 🇺🇸    USA             Salt Lake City, UT  10.124.1.143  1080  us-slc-wg-socks5-306.relays.mullvad.net  us-slc-wg-306  23.234.114.127   2607:9000:d00:7::f001      10     no     Tzulo
 🇺🇸    USA             Salt Lake City, UT  10.124.1.144  1080  us-slc-wg-socks5-307.relays.mullvad.net  us-slc-wg-307  23.234.115.3     2607:9000:d00:8::f001      10     no     Tzulo
 🇺🇸    USA             Salt Lake City, UT  10.124.1.145  1080  us-slc-wg-socks5-308.relays.mullvad.net  us-slc-wg-308  23.234.115.127   2607:9000:d00:9::f001      10     no     Tzulo
+🇺🇸    USA             San Francisco, CA   10.124.1.14   1080  us-sfo-wg-socks5-001.relays.mullvad.net  us-sfo-wg-001  158.173.195.3    2a09:9b81::1:f001          10     no     Eisenia
+🇺🇸    USA             San Francisco, CA   10.124.1.15   1080  us-sfo-wg-socks5-002.relays.mullvad.net  us-sfo-wg-002  158.173.195.126  2a09:9b81::2:f001          10     no     Eisenia
 🇺🇸    USA             San Jose, CA        10.124.0.107  1080  us-sjc-wg-socks5-001.relays.mullvad.net  us-sjc-wg-001  23.144.160.67    2604:e8c0:6::f001          100    yes    xtom
 🇺🇸    USA             San Jose, CA        10.124.0.160  1080  us-sjc-wg-socks5-002.relays.mullvad.net  us-sjc-wg-002  23.144.160.86    2604:e8c0:6::f101          100    yes    xtom
 🇺🇸    USA             San Jose, CA        10.124.0.161  1080  us-sjc-wg-socks5-003.relays.mullvad.net  us-sjc-wg-003  23.144.160.106   2604:e8c0:6::f201          100    yes    xtom
