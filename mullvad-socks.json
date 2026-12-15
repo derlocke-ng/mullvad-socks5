@@ -4194,6 +4194,24 @@
     "flag": "🇪🇸"
   },
   {
+    "relay": "es-bcn-wg-002",
+    "socks_name": "es-bcn-wg-socks5-002.relays.mullvad.net",
+    "socks_port": 1080,
+    "country_code": "ES",
+    "country_name": "Spain",
+    "city_code": "bcn",
+    "city_name": "Barcelona",
+    "ipv4_addr_in": "136.176.237.126",
+    "ipv6_addr_in": "2a09:9b84::2:f001",
+    "provider": "Eisenia",
+    "owned": false,
+    "speed": 10,
+    "socks_ip": "10.124.0.253",
+    "alias": "es-bcn-002.mullvad.home",
+    "reachable": null,
+    "flag": "🇪🇸"
+  },
+  {
     "relay": "es-bcn-wg-101",
     "socks_name": "es-bcn-wg-socks5-101.relays.mullvad.net",
     "socks_port": 1080,

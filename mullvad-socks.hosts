@@ -123,6 +123,7 @@
 10.124.2.6 ee-tll-wg-socks5-102.relays.mullvad.net
 10.124.2.7 ee-tll-wg-socks5-103.relays.mullvad.net
 10.124.0.252 es-bcn-wg-socks5-001.relays.mullvad.net
+10.124.0.253 es-bcn-wg-socks5-002.relays.mullvad.net
 10.124.0.33 es-bcn-wg-socks5-101.relays.mullvad.net
 10.124.0.73 es-bcn-wg-socks5-102.relays.mullvad.net
 10.124.0.123 es-bcn-wg-socks5-103.relays.mullvad.net
@@ -635,6 +636,7 @@
 10.124.2.6 ee-tll-102.mullvad.home
 10.124.2.7 ee-tll-103.mullvad.home
 10.124.0.252 es-bcn-001.mullvad.home
+10.124.0.253 es-bcn-002.mullvad.home
 10.124.0.33 es-bcn-101.mullvad.home
 10.124.0.73 es-bcn-102.mullvad.home
 10.124.0.123 es-bcn-103.mullvad.home
