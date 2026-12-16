@@ -216,24 +216,9 @@ runs every 6 hours, on a push to the script, and from *Actions → Run workflow*
 It refuses to publish when fewer than half of the names resolve (DNS trouble),
 so a bad run never replaces good lists.
 
-### Checking the proxies (optional)
-
-With a Mullvad WireGuard configuration in the repository secrets, the workflow
-connects to Mullvad and lists only the proxies that answer a SOCKS5 greeting.
-Without them, or when the tunnel does not come up, it lists every proxy on an
-active relay — the lists are built either way.
-
-Generate a WireGuard configuration in your [Mullvad account](https://mullvad.net/account)
-(a device of its own for this), then add as *Actions secrets*:
-
-| secret | from the configuration |
-|---|---|
-| `MULLVAD_PRIVATE_KEY` | `[Interface] PrivateKey` |
-| `MULLVAD_ADDRESS` | `[Interface] Address`, e.g. `10.64.0.2/32` |
-| `MULLVAD_SERVER_PUBLIC_KEY` | `[Peer] PublicKey` |
-| `MULLVAD_SERVER_ENDPOINT` | `[Peer] Endpoint`, e.g. `185.65.135.1:51820` |
-
-Only Mullvad's internal network (`10.64.0.0/10`) goes through the tunnel.
+The build needs no VPN and no secrets: it lists every proxy on a relay Mullvad
+marks active. Checking that each one answers only works from inside a Mullvad
+connection, so that is left to a local run with `--check` (below).
 
 ## Run it yourself
 
