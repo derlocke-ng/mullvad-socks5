@@ -38,6 +38,9 @@ socks5://10.124.0.10:1080?title=br-for-wg-socks5-001&cc=BR&city=Fortaleza&color=
 socks5://10.124.0.12:1080?title=br-for-wg-socks5-002&cc=BR&city=Fortaleza&color=2dd287&proxyDNS=true
 socks5://10.124.2.31:1080?title=br-sao-wg-socks5-201&cc=BR&city=Sao%20Paulo&color=2dd287&proxyDNS=true
 socks5://10.124.2.32:1080?title=br-sao-wg-socks5-202&cc=BR&city=Sao%20Paulo&color=2dd287&proxyDNS=true
+socks5://10.124.1.212:1080?title=br-sao-wg-socks5-301&cc=BR&city=Sao%20Paulo&color=2dd287&proxyDNS=true
+socks5://10.124.2.2:1080?title=br-sao-wg-socks5-302&cc=BR&city=Sao%20Paulo&color=2dd287&proxyDNS=true
+socks5://10.124.2.52:1080?title=br-sao-wg-socks5-304&cc=BR&city=Sao%20Paulo&color=2dd287&proxyDNS=true
 socks5://10.124.0.225:1080?title=bg-sof-wg-socks5-001&cc=BG&city=Sofia&color=9ad22d&proxyDNS=true
 socks5://10.124.0.226:1080?title=bg-sof-wg-socks5-002&cc=BG&city=Sofia&color=9ad22d&proxyDNS=true
 socks5://10.124.0.100:1080?title=bg-sof-wg-socks5-003&cc=BG&city=Sofia&color=9ad22d&proxyDNS=true
@@ -515,5 +518,7 @@ socks5://10.124.1.104:1080?title=us-sea-wg-socks5-405&cc=US&city=Seattle%2C%20WA
 socks5://10.124.1.105:1080?title=us-sea-wg-socks5-406&cc=US&city=Seattle%2C%20WA&color=2dd2d0&proxyDNS=true
 socks5://10.124.1.106:1080?title=us-sea-wg-socks5-407&cc=US&city=Seattle%2C%20WA&color=2dd2d0&proxyDNS=true
 socks5://10.124.1.107:1080?title=us-sea-wg-socks5-408&cc=US&city=Seattle%2C%20WA&color=2dd2d0&proxyDNS=true
+socks5://10.124.0.29:1080?title=us-uyk-wg-socks5-201&cc=US&city=Secaucus%2C%20NJ&color=2dd2d0&proxyDNS=true
+socks5://10.124.0.169:1080?title=us-uyk-wg-socks5-202&cc=US&city=Secaucus%2C%20NJ&color=2dd2d0&proxyDNS=true
 socks5://10.124.1.108:1080?title=us-was-wg-socks5-001&cc=US&city=Washington%20DC&color=2dd2d0&proxyDNS=true
 socks5://10.124.1.109:1080?title=us-was-wg-socks5-002&cc=US&city=Washington%20DC&color=2dd2d0&proxyDNS=true
