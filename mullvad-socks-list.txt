@@ -1,4 +1,4 @@
-Mullvad SOCKS5 proxies: 524 (active relays, resolved names)
+Mullvad SOCKS5 proxies: 526 (active relays, resolved names)
 Reachable only through a Mullvad VPN connection.
 
 flag  country         city                socks5        port  hostname                                 relay          ipv4_in          ipv6_in                    speed  owned  provider
@@ -344,6 +344,8 @@ flag  country         city                socks5        port  hostname          
 🇺🇸    USA             Atlanta, GA         10.124.1.135  1080  us-atl-wg-socks5-406.relays.mullvad.net  us-atl-wg-406  23.234.110.127   2607:9000:c00:36::f001     10     no     Tzulo
 🇺🇸    USA             Atlanta, GA         10.124.1.136  1080  us-atl-wg-socks5-407.relays.mullvad.net  us-atl-wg-407  23.234.111.3     2607:9000:c00:37::f001     10     no     Tzulo
 🇺🇸    USA             Atlanta, GA         10.124.1.137  1080  us-atl-wg-socks5-408.relays.mullvad.net  us-atl-wg-408  23.234.111.127   2607:9000:c00:38::f001     10     no     Tzulo
+🇺🇸    USA             Boston, MA          10.124.0.85   1080  us-bos-wg-socks5-001.relays.mullvad.net  us-bos-wg-001  173.209.5.3      2a12:606::1:f001           10     no     Eisenia
+🇺🇸    USA             Boston, MA          10.124.0.126  1080  us-bos-wg-socks5-002.relays.mullvad.net  us-bos-wg-002  173.209.5.126    2a12:606::2:f001           10     no     Eisenia
 🇺🇸    USA             Boston, MA          10.124.0.127  1080  us-bos-wg-socks5-101.relays.mullvad.net  us-bos-wg-101  149.40.50.98     2a02:6ea0:f901::a01f       10     no     DataPacket
 🇺🇸    USA             Boston, MA          10.124.0.197  1080  us-bos-wg-socks5-102.relays.mullvad.net  us-bos-wg-102  149.40.50.112    2a02:6ea0:f901:1::a02f     10     no     DataPacket
 🇺🇸    USA             Chicago, IL         10.124.0.80   1080  us-chi-wg-socks5-101.relays.mullvad.net  us-chi-wg-101  135.136.54.2     2a0d:5600:144:30::f001     20     no     M247
