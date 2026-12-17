@@ -1,4 +1,4 @@
-Mullvad SOCKS5 proxies: 526 (active relays, resolved names)
+Mullvad SOCKS5 proxies: 518 (active relays, resolved names)
 Reachable only through a Mullvad VPN connection.
 
 flag  country         city                socks5        port  hostname                                 relay          ipv4_in          ipv6_in                    speed  owned  provider
@@ -413,14 +413,6 @@ flag  country         city                socks5        port  hostname          
 🇺🇸    USA             Kansas City, MO     10.124.2.63   1080  us-mkc-wg-socks5-103.relays.mullvad.net  us-mkc-wg-103  155.2.191.103    2602:fed2:7e0a::f201       10     no     hostuniversal
 🇺🇸    USA             Kansas City, MO     10.124.2.64   1080  us-mkc-wg-socks5-104.relays.mullvad.net  us-mkc-wg-104  155.2.191.153    2602:fed2:7e0a::f301       10     no     hostuniversal
 🇺🇸    USA             Kansas City, MO     10.124.2.65   1080  us-mkc-wg-socks5-105.relays.mullvad.net  us-mkc-wg-105  155.2.191.203    2602:fed2:7e0a::f401       10     no     hostuniversal
-🇺🇸    USA             Los Angeles, CA     10.124.1.243  1080  us-lax-wg-socks5-001.relays.mullvad.net  us-lax-wg-001  23.234.72.2      2607:9000:300:31::f001     20     no     Tzulo
-🇺🇸    USA             Los Angeles, CA     10.124.2.108  1080  us-lax-wg-socks5-002.relays.mullvad.net  us-lax-wg-002  23.234.72.127    2607:9000:300:32::f001     20     no     Tzulo
-🇺🇸    USA             Los Angeles, CA     10.124.2.109  1080  us-lax-wg-socks5-003.relays.mullvad.net  us-lax-wg-003  23.234.73.2      2607:9000:300:33::f001     20     no     Tzulo
-🇺🇸    USA             Los Angeles, CA     10.124.2.110  1080  us-lax-wg-socks5-004.relays.mullvad.net  us-lax-wg-004  23.234.73.127    2607:9000:300:34::f001     20     no     Tzulo
-🇺🇸    USA             Los Angeles, CA     10.124.2.111  1080  us-lax-wg-socks5-005.relays.mullvad.net  us-lax-wg-005  23.234.74.2      2607:9000:300:35::f001     20     no     Tzulo
-🇺🇸    USA             Los Angeles, CA     10.124.2.112  1080  us-lax-wg-socks5-006.relays.mullvad.net  us-lax-wg-006  23.234.74.127    2607:9000:300:36::f001     20     no     Tzulo
-🇺🇸    USA             Los Angeles, CA     10.124.2.113  1080  us-lax-wg-socks5-007.relays.mullvad.net  us-lax-wg-007  23.234.75.2      2607:9000:300:37::f001     20     no     Tzulo
-🇺🇸    USA             Los Angeles, CA     10.124.2.114  1080  us-lax-wg-socks5-008.relays.mullvad.net  us-lax-wg-008  23.234.75.127    2607:9000:300:38::f001     20     no     Tzulo
 🇺🇸    USA             Los Angeles, CA     10.124.2.29   1080  us-lax-wg-socks5-202.relays.mullvad.net  us-lax-wg-202  169.150.203.15   2a02:6ea0:c859:2::a02f     10     no     DataPacket
 🇺🇸    USA             Los Angeles, CA     10.124.2.30   1080  us-lax-wg-socks5-203.relays.mullvad.net  us-lax-wg-203  169.150.203.28   2a02:6ea0:c859:3::a03f     10     no     DataPacket
 🇺🇸    USA             Los Angeles, CA     10.124.0.101  1080  us-lax-wg-socks5-401.relays.mullvad.net  us-lax-wg-401  146.70.173.2     2a0d:5600:8:4::f001        20     no     M247
