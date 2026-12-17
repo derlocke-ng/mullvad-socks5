@@ -1,4 +1,4 @@
-Mullvad SOCKS5 proxies: 518 (active relays, resolved names)
+Mullvad SOCKS5 proxies: 522 (active relays, resolved names)
 Reachable only through a Mullvad VPN connection.
 
 flag  country         city                socks5        port  hostname                                 relay          ipv4_in          ipv6_in                    speed  owned  provider
@@ -206,6 +206,10 @@ flag  country         city                socks5        port  hostname          
 🇳🇴    Norway          Oslo                10.124.0.67   1080  no-osl-wg-socks5-101.relays.mullvad.net  no-osl-wg-101  141.98.253.5     2a03:1b20:c:f011:1::f001   10     yes    31173
 🇳🇴    Norway          Oslo                10.124.0.103  1080  no-osl-wg-socks5-102.relays.mullvad.net  no-osl-wg-102  141.98.253.85    2a03:1b20:c:f011:2::f001   10     yes    31173
 🇳🇴    Norway          Oslo                10.124.0.104  1080  no-osl-wg-socks5-103.relays.mullvad.net  no-osl-wg-103  141.98.253.165   2a03:1b20:c:f011:3::f001   10     yes    31173
+🇳🇴    Norway          Stavanger           10.124.2.38   1080  no-svg-wg-socks5-001.relays.mullvad.net  no-svg-wg-001  194.127.199.2    2a02:20c8:4120::a01f       10     yes    Blix
+🇳🇴    Norway          Stavanger           10.124.2.39   1080  no-svg-wg-socks5-002.relays.mullvad.net  no-svg-wg-002  194.127.199.31   2a02:20c8:4120::a02f       10     yes    Blix
+🇳🇴    Norway          Stavanger           10.124.2.40   1080  no-svg-wg-socks5-003.relays.mullvad.net  no-svg-wg-003  194.127.199.62   2a02:20c8:4120::a03f       10     yes    Blix
+🇳🇴    Norway          Stavanger           10.124.2.41   1080  no-svg-wg-socks5-004.relays.mullvad.net  no-svg-wg-004  194.127.199.93   2a02:20c8:4120::a04f       10     yes    Blix
 🇵🇪    Peru            Lima                10.124.1.81   1080  pe-lim-wg-socks5-001.relays.mullvad.net  pe-lim-wg-001  95.173.223.130   2a02:6ea0:5500:1::f001     10     no     DataPacket
 🇵🇪    Peru            Lima                10.124.1.82   1080  pe-lim-wg-socks5-002.relays.mullvad.net  pe-lim-wg-002  95.173.223.159   2a02:6ea0:5500:2::f001     10     no     DataPacket
 🇵🇭    Philippines     Manila              10.124.0.145  1080  ph-mnl-wg-socks5-001.relays.mullvad.net  ph-mnl-wg-001  129.227.118.162  2602:ffe4:c06:11e::f001    10     no     Zenlayer
